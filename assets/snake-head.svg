@@ -1,16 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 80" width="1000" height="80" role="img" aria-label="Contribution snake">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="1000" height="84" role="img" aria-label="Contribution snake">
+  <style>
+    text{font-family:'Courier New',Consolas,monospace}
+    .l{font-size:11px;letter-spacing:3px;fill:#8A7CC8}
+    .h{font-size:22px;font-weight:700;fill:url(#estg)}
+    .t{font-size:14px;fill:#E3C4FF}
+    .c{font-size:11px;letter-spacing:1px;fill:#8A7CC8}
+    .n{font-size:15px;font-weight:700;fill:#E3C4FF}
+  </style>
   <defs>
-    <linearGradient id="esT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
-    <filter id="esGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <pattern id="esGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+    <linearGradient id="espg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D0936"/><stop offset="1" stop-color="#070522"/></linearGradient>
+    <linearGradient id="essg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF3DB8"/><stop offset="0.5" stop-color="#B04DFF"/><stop offset="1" stop-color="#4D7CFF"/></linearGradient>
+    <linearGradient id="estg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
+    <filter id="esgl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="esgs" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+    <pattern id="esgr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
   </defs>
-  <rect width="1000" height="80" fill="#06041A"/>
-  <rect width="1000" height="80" fill="url(#esGrid)"/>
-  <line x1="24" y1="0" x2="24" y2="80" stroke="#FF3DB8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 6"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
-  <line x1="24" y1="38" x2="50" y2="38" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
-  <circle cx="24" cy="38" r="4" fill="#FF3DB8" filter="url(#esGlow)"/>
-  <rect x="50" y="10" width="926" height="56" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
-  <path d="M50 20V10H60M966 10H976V20M50 56V66H60M966 66H976V56" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
-  <text x="82" y="32" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="3" fill="#8A7CC8" >04 — ACTIVITY</text>
-  <text x="82" y="56" font-family="'Courier New', Consolas, monospace" font-size="20" font-weight="700" fill="url(#esT)">&gt; snake.run</text>
+  <rect width="1000" height="84" fill="#05031A"/>
+  <rect width="1000" height="84" fill="url(#esgr)"/>
+  <line x1="22" y1="0" x2="22" y2="84" stroke="#FF3DB8" stroke-width="7" opacity="0.28" filter="url(#esgs)"/>
+  <line x1="22" y1="0" x2="22" y2="84" stroke="#FF3DB8" stroke-width="2" opacity="0.9"/>
+  <circle cx="22" cy="0" r="3" fill="#FFD6F0" filter="url(#esgl)"><animate attributeName="cy" values="0;84" dur="3.4s" repeatCount="indefinite"/></circle>
+  <circle cx="22" cy="0" r="3" fill="#FFD6F0" filter="url(#esgl)"><animate attributeName="cy" values="0;84" dur="5.1s" repeatCount="indefinite"/></circle>
+  <line x1="22" y1="42" x2="46" y2="42" stroke="#FF3DB8" stroke-width="2" filter="url(#esgl)"/>
+  <circle cx="22" cy="42" r="5" fill="#FF3DB8" filter="url(#esgl)"/>
+  <polygon points="62,16 980,16 980,52 964,68 46,68 46,32" fill="url(#espg)"/>
+  <polygon points="62,16 980,16 980,52 964,68 46,68 46,32" fill="none" stroke="url(#essg)" stroke-width="4" opacity="0.6" filter="url(#esgs)"/>
+  <polygon points="62,16 980,16 980,52 964,68 46,68 46,32" fill="none" stroke="url(#essg)" stroke-width="1.6"/>
+  <rect x="62" y="14.5" width="70" height="3" rx="1.5" fill="#FF3DB8" filter="url(#esgl)"><animate attributeName="x" values="62;910;62" dur="6s" repeatCount="indefinite"/></rect>
+  <polygon points="76,5 198,5 188,27 76,27" fill="#05031A" stroke="#FF3DB8" stroke-width="1.2" filter="url(#esgl)"/>
+  <text x="88" y="20" font-size="11" letter-spacing="2" fill="#FF3DB8">// ACTIVITY</text>
+  <text class="h" x="80" y="52" style="font-size:20px">&gt; snake.run</text>
 </svg>
