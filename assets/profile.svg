@@ -35,8 +35,6 @@
   <text class="t" x="80" y="110">Anadolu Üniversitesi Biltek MYO Bilgisayar Programcılığı 2. sınıf öğrencisiyim.</text>
   <text class="t" x="80" y="134">Eskişehir’de yaşıyorum. Backend geliştirme (Node.js, C#, ASP.NET Core, MySQL)</text>
   <text class="t" x="80" y="158">üzerine odaklanıyor, yeni sistemler kurmayı seviyorum.</text>
-  
-
   <rect x="830" y="112" width="9" height="16" fill="#FF3DB8" filter="url(#epgl)"><animate attributeName="height" values="16;48;16" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="112;80;112" dur="1.10s" repeatCount="indefinite"/></rect>
   <rect x="846" y="84" width="9" height="44" fill="#B04DFF" filter="url(#epgl)"><animate attributeName="height" values="44;20;44" dur="1.33s" repeatCount="indefinite"/><animate attributeName="y" values="84;108;84" dur="1.33s" repeatCount="indefinite"/></rect>
   <rect x="862" y="104" width="9" height="24" fill="#4D7CFF" filter="url(#epgl)"><animate attributeName="height" values="24;56;24" dur="1.56s" repeatCount="indefinite"/><animate attributeName="y" values="104;72;104" dur="1.56s" repeatCount="indefinite"/></rect>
