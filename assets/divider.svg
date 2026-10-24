@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 14" width="1000" height="14" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="edLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A1FFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF3DB8"/>
+      <stop offset="1" stop-color="#2A1FFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="edGlow" x="-50%" y="-300%" width="200%" height="700%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="100" y="6" width="800" height="2" fill="url(#edLine)" filter="url(#edGlow)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="100" cy="7" r="2.5" fill="#FFD6F0" filter="url(#edGlow)">
+    <animate attributeName="cx" values="100;900;100" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</svg>
