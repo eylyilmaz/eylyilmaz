@@ -1,42 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-label="Eylül Yılmaz — Backend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 414" width="1000" height="414" role="img" aria-label="Eylül Yılmaz — Backend Developer">
+  <style>
+    text{font-family:'Courier New',Consolas,monospace}
+    .l{font-size:11px;letter-spacing:3px;fill:#8A7CC8}
+    .h{font-size:22px;font-weight:700;fill:url(#ehtg)}
+    .t{font-size:14px;fill:#E3C4FF}
+    .c{font-size:11px;letter-spacing:1px;fill:#8A7CC8}
+    .n{font-size:15px;font-weight:700;fill:#E3C4FF}
+  </style>
   <defs>
-    <linearGradient id="ehG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF3DB8"/><stop offset="0.55" stop-color="#B04DFF"/><stop offset="1" stop-color="#4D7CFF"/></linearGradient>
-    <linearGradient id="ehT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
-    <filter id="ehGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <pattern id="ehGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+    <linearGradient id="ehpg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D0936"/><stop offset="1" stop-color="#070522"/></linearGradient>
+    <linearGradient id="ehsg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF3DB8"/><stop offset="0.5" stop-color="#B04DFF"/><stop offset="1" stop-color="#4D7CFF"/></linearGradient>
+    <linearGradient id="ehtg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
+    <filter id="ehgl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="ehgs" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+    <pattern id="ehgr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+    <linearGradient id="ehsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05031A"/><stop offset="0.55" stop-color="#0C0745"/><stop offset="1" stop-color="#2118C4"/></linearGradient>
+    <radialGradient id="ehmh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF3DB8" stop-opacity="0.55"/><stop offset="0.6" stop-color="#B04DFF" stop-opacity="0.18"/><stop offset="1" stop-color="#B04DFF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ehmc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB3E6"/><stop offset="0.5" stop-color="#FF3DB8"/><stop offset="1" stop-color="#B04DFF"/></linearGradient>
+    <clipPath id="ehc"><polygon points="62,22 980,22 980,284 964,300 46,300 46,38"/></clipPath>
   </defs>
-  <rect width="1000" height="400" fill="#06041A"/>
-  <rect width="1000" height="400" fill="url(#ehGrid)"/>
-  <line x1="24" y1="0" x2="24" y2="400" stroke="#FF3DB8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 6"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
-  <line x1="24" y1="60" x2="50" y2="60" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
-  <circle cx="24" cy="60" r="4" fill="#FF3DB8" filter="url(#ehGlow)"/>
-  <line x1="24" y1="334" x2="50" y2="334" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
-  <circle cx="24" cy="334" r="4" fill="#FF3DB8" filter="url(#ehGlow)"/>
-  <rect x="50" y="24" width="926" height="250" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
-  <path d="M50 34V24H60M966 24H976V34M50 264V274H60M966 274H976V264" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
-  <circle cx="300" cy="150" r="170" fill="none" stroke="#B04DFF" stroke-opacity="0.18" stroke-dasharray="4 10"><animateTransform attributeName="transform" type="rotate" from="0 300 150" to="360 300 150" dur="90s" repeatCount="indefinite"/></circle>
-  <text x="82" y="62" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >IDENTIFICATION — GITHUB / EYLYILMAZ</text>
-  <text x="80" y="142" font-family="'Courier New', Consolas, monospace" font-size="66" font-weight="700" letter-spacing="2" fill="#FF3DB8" fill-opacity="0.75" filter="url(#ehGlow)">Eylül Yılmaz<animateTransform attributeName="transform" type="translate" values="0 0;0 0;5 0;-5 1;0 0;0 0" keyTimes="0;0.8;0.83;0.86;0.9;1" dur="4s" repeatCount="indefinite"/></text>
-  <text x="80" y="142" font-family="'Courier New', Consolas, monospace" font-size="66" font-weight="700" letter-spacing="2" fill="#4D7CFF" fill-opacity="0.6" >Eylül Yılmaz<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 0;5 -1;0 0;0 0" keyTimes="0;0.8;0.83;0.86;0.9;1" dur="4s" repeatCount="indefinite"/></text>
-  <text x="80" y="142" font-family="'Courier New', Consolas, monospace" font-size="66" font-weight="700" letter-spacing="2" fill="url(#ehT)" fill-opacity="1" >Eylül Yılmaz</text>
-  <text x="82" y="180" font-family="'Courier New', Consolas, monospace" font-size="16" letter-spacing="6" fill="#FF3DB8" font-weight="700" filter="url(#ehGlow)">BACKEND DEVELOPER</text>
-  <rect x="82" y="192" width="262" height="2" fill="url(#ehG)" filter="url(#ehGlow)"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/></rect>
-  <text x="82" y="226" font-family="'Courier New', Consolas, monospace" font-size="14" letter-spacing="0" fill="#E3C4FF" fill-opacity="0.85">Anadolu Üniversitesi Biltek MYO • Eskişehir</text>
-  <rect x="650" y="50" width="300" height="140" rx="2" fill="#06041A" fill-opacity="0.6" stroke="#2A1FFF" stroke-opacity="0.6"/>
-  <text x="666" y="70" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="3" fill="#8A7CC8" >SYSTEM LOG</text>
-  <text x="666" y="100" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#E3C4FF"><tspan fill="#FF3DB8">[sys]</tspan> session acquired<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.03;0.07;0.93;1" dur="9s" repeatCount="indefinite"/></text>
-  <text x="666" y="122" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#E3C4FF"><tspan fill="#B04DFF">[net]</tspan> node eskisehir online<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15;0.19;0.93;1" dur="9s" repeatCount="indefinite"/></text>
-  <text x="666" y="144" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#E3C4FF"><tspan fill="#4D7CFF">[dev]</tspan> backend modules loaded<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.27;0.31;0.93;1" dur="9s" repeatCount="indefinite"/></text>
-  <text x="666" y="166" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#E3C4FF"><tspan fill="#FF3DB8">[ok]</tspan> system ready<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.39;0.43;0.93;1" dur="9s" repeatCount="indefinite"/></text>
-  <text x="666" y="186" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#FF3DB8">$ _<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></text>
-  <rect x="760" y="222" width="190" height="40" rx="2" fill="none" stroke="#2A1FFF" stroke-opacity="0.6"/>
-  <text x="772" y="238" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="2" fill="#8A7CC8" >DWG NO.  EY-001</text>
-  <text x="772" y="254" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="1" fill="#8A7CC8" >SHEET  PROFILE — REV 10.26</text>
-  <rect x="50" y="296" width="926" height="76" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
-  <path d="M50 306V296H60M966 296H976V306M50 362V372H60M966 372H976V362" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
-  <text x="82" y="324" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >CURRENT STATUS</text>
-  <text x="82" y="354" font-family="'Courier New', Consolas, monospace" font-size="18" font-weight="700" fill="#E3C4FF">Bilgisayar Programcılığı — 2. sınıf</text>
-  <rect x="724" y="318" width="216" height="34" rx="2" fill="#FF3DB8" fill-opacity="0.08" stroke="#FF3DB8" stroke-opacity="0.8"/>
-  <text x="832" y="340" font-family="'Courier New', Consolas, monospace" font-size="13" letter-spacing="3" text-anchor="middle" fill="#FF3DB8" filter="url(#ehGlow)">ESKİŞEHİR • TR</text>
-  <rect x="0" y="0" width="1000" height="5" fill="#FF3DB8" fill-opacity="0.10"><animateTransform attributeName="transform" type="translate" values="0 -10;0 410" dur="7s" repeatCount="indefinite"/></rect>
+  <rect width="1000" height="414" fill="#05031A"/>
+  <rect width="1000" height="414" fill="url(#ehgr)"/>
+  <line x1="22" y1="0" x2="22" y2="414" stroke="#FF3DB8" stroke-width="7" opacity="0.28" filter="url(#ehgs)"/>
+  <line x1="22" y1="0" x2="22" y2="414" stroke="#FF3DB8" stroke-width="2" opacity="0.9"/>
+  <circle cx="22" cy="0" r="3" fill="#FFD6F0" filter="url(#ehgl)"><animate attributeName="cy" values="0;414" dur="3.4s" repeatCount="indefinite"/></circle>
+  <circle cx="22" cy="0" r="3" fill="#FFD6F0" filter="url(#ehgl)"><animate attributeName="cy" values="0;414" dur="5.1s" repeatCount="indefinite"/></circle>
+  <line x1="22" y1="60" x2="46" y2="60" stroke="#FF3DB8" stroke-width="2" filter="url(#ehgl)"/>
+  <circle cx="22" cy="60" r="5" fill="#FF3DB8" filter="url(#ehgl)"/>
+  <line x1="22" y1="360" x2="46" y2="360" stroke="#FF3DB8" stroke-width="2" filter="url(#ehgl)"/>
+  <circle cx="22" cy="360" r="5" fill="#FF3DB8" filter="url(#ehgl)"/>
+  <polygon points="62,22 980,22 980,284 964,300 46,300 46,38" fill="url(#ehsky)"/>
+  <g clip-path="url(#ehc)">
+   <rect x="46" y="22" width="934" height="278" fill="url(#ehgr)"/>
+   <circle cx="812" cy="128" r="150" fill="url(#ehmh)"><animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/></circle>
+   <circle cx="812" cy="128" r="58" fill="url(#ehmc)" filter="url(#ehgl)"/>
+   <circle cx="812" cy="128" r="86" fill="none" stroke="#4D7CFF" stroke-width="1.4" stroke-dasharray="3 9" filter="url(#ehgl)"><animateTransform attributeName="transform" type="rotate" from="0 812 128" to="360 812 128" dur="40s" repeatCount="indefinite"/></circle>
+   <circle cx="812" cy="128" r="108" fill="none" stroke="#B04DFF" stroke-width="1" stroke-dasharray="26 12 4 12" opacity="0.7"><animateTransform attributeName="transform" type="rotate" from="360 812 128" to="0 812 128" dur="70s" repeatCount="indefinite"/></circle>
+  </g>
+  <g clip-path="url(#ehc)">
+   <g filter="url(#ehgl)" fill="#060321" stroke="#FF3DB8" stroke-opacity="0.75" stroke-width="1.2">
+    <rect x="46" y="252" width="50" height="48"/>
+    <rect x="96" y="236" width="40" height="64"/>
+    <rect x="136" y="262" width="56" height="38"/>
+    <rect x="192" y="278" width="44" height="22"/>
+    <rect x="236" y="286" width="60" height="14"/>
+    <rect x="640" y="204" width="56" height="96"/>
+    <rect x="696" y="166" width="48" height="134"/>
+    <rect x="744" y="196" width="60" height="104"/>
+    <rect x="804" y="148" width="52" height="152"/>
+    <rect x="856" y="182" width="46" height="118"/>
+    <rect x="902" y="214" width="40" height="86"/>
+    <rect x="942" y="170" width="38" height="130"/>
+   </g>
+   <rect x="60" y="262" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.4s" begin="-0s" repeatCount="indefinite"/></rect>
+   <rect x="106" y="248" width="5" height="3" fill="#4D7CFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.9s" begin="-1s" repeatCount="indefinite"/></rect>
+   <rect x="150" y="274" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.8s" begin="-2s" repeatCount="indefinite"/></rect>
+   <rect x="654" y="222" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.6s" begin="-3s" repeatCount="indefinite"/></rect>
+   <rect x="710" y="184" width="5" height="3" fill="#4D7CFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.8s" begin="-0s" repeatCount="indefinite"/></rect>
+   <rect x="758" y="214" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.5s" begin="-1s" repeatCount="indefinite"/></rect>
+   <rect x="818" y="168" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.1s" begin="-2s" repeatCount="indefinite"/></rect>
+   <rect x="870" y="200" width="5" height="3" fill="#4D7CFF"><animate attributeName="opacity" values="1;0.15;1" dur="2.9s" begin="-3s" repeatCount="indefinite"/></rect>
+   <rect x="914" y="232" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="1.7s" begin="-0s" repeatCount="indefinite"/></rect>
+   <rect x="954" y="190" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.7s" begin="-1s" repeatCount="indefinite"/></rect>
+   <rect x="960" y="250" width="5" height="3" fill="#4D7CFF"><animate attributeName="opacity" values="1;0.15;1" dur="3.5s" begin="-2s" repeatCount="indefinite"/></rect>
+   <rect x="766" y="260" width="5" height="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.15;1" dur="2.3s" begin="-3s" repeatCount="indefinite"/></rect>
+  </g>
+  <g clip-path="url(#ehc)" stroke="#9A86FF" stroke-opacity="0.45">
+   <line x1="120" y1="-20" x2="117" y2="-6"><animateTransform attributeName="transform" type="translate" values="0 0;-30 340" dur="1.10s" begin="-0.0s" repeatCount="indefinite"/></line>
+   <line x1="300" y1="-20" x2="297" y2="-6"><animateTransform attributeName="transform" type="translate" values="0 0;-30 340" dur="1.23s" begin="-0.3s" repeatCount="indefinite"/></line>
+   <line x1="470" y1="-20" x2="467" y2="-6"><animateTransform attributeName="transform" type="translate" values="0 0;-30 340" dur="1.36s" begin="-0.6s" repeatCount="indefinite"/></line>
+   <line x1="610" y1="-20" x2="607" y2="-6"><animateTransform attributeName="transform" type="translate" values="0 0;-30 340" dur="1.49s" begin="-0.9s" repeatCount="indefinite"/></line>
+   <line x1="980" y1="-20" x2="977" y2="-6"><animateTransform attributeName="transform" type="translate" values="0 0;-30 340" dur="1.62s" begin="-1.2s" repeatCount="indefinite"/></line>
+   <line x1="70" y1="-20" x2="67" y2="-6"><animateTransform attributeName="transform" type="translate" values="0 0;-30 340" dur="1.75s" begin="-1.5s" repeatCount="indefinite"/></line>
+  </g>
+  <rect x="46" y="296" width="934" height="3" fill="#FF3DB8" filter="url(#ehgl)"/>
+  <polygon points="62,22 980,22 980,284 964,300 46,300 46,38" fill="none" stroke="url(#ehsg)" stroke-width="4" opacity="0.6" filter="url(#ehgs)"/>
+  <polygon points="62,22 980,22 980,284 964,300 46,300 46,38" fill="none" stroke="url(#ehsg)" stroke-width="1.6"/>
+  <rect x="62" y="20.5" width="70" height="3" rx="1.5" fill="#FF3DB8" filter="url(#ehgl)"><animate attributeName="x" values="62;910;62" dur="6s" repeatCount="indefinite"/></rect>
+  <polygon points="76,11 270,11 260,33 76,33" fill="#05031A" stroke="#FF3DB8" stroke-width="1.2" filter="url(#ehgl)"/>
+  <text x="88" y="26" font-size="11" letter-spacing="2" fill="#FF3DB8">eylyilmaz@night-city</text>
+  <text class="l" x="80" y="64">GITHUB / EYLYILMAZ</text>
+  <text x="80" y="142" font-size="64" font-weight="700" letter-spacing="2" fill="#FF3DB8" fill-opacity="0.8" filter="url(#ehgl)">Eylül Yılmaz<animateTransform attributeName="transform" type="translate" values="0 0;0 0;5 0;-5 1;0 0;0 0" keyTimes="0;0.8;0.83;0.86;0.9;1" dur="4s" repeatCount="indefinite"/></text>
+  <text x="80" y="142" font-size="64" font-weight="700" letter-spacing="2" fill="#4D7CFF" fill-opacity="0.65">Eylül Yılmaz<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 0;5 -1;0 0;0 0" keyTimes="0;0.8;0.83;0.86;0.9;1" dur="4s" repeatCount="indefinite"/></text>
+  <text x="80" y="142" font-size="64" font-weight="700" letter-spacing="2" fill="url(#ehtg)">Eylül Yılmaz</text>
+  <text x="82" y="182" font-size="16" font-weight="700" letter-spacing="6" fill="#FF3DB8" filter="url(#ehgl)">BACKEND DEVELOPER</text>
+  <rect x="82" y="194" width="262" height="3" rx="1.5" fill="url(#ehsg)" filter="url(#ehgl)"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.5s" repeatCount="indefinite"/></rect>
+  <text class="t" x="82" y="228" fill-opacity="0.9">Anadolu Üniversitesi Biltek MYO • Eskişehir</text>
+  <polygon points="62,324 980,324 980,380 964,396 46,396 46,340" fill="url(#ehpg)"/>
+  <polygon points="62,324 980,324 980,380 964,396 46,396 46,340" fill="none" stroke="url(#ehsg)" stroke-width="4" opacity="0.6" filter="url(#ehgs)"/>
+  <polygon points="62,324 980,324 980,380 964,396 46,396 46,340" fill="none" stroke="url(#ehsg)" stroke-width="1.6"/>
+  <rect x="62" y="322.5" width="70" height="3" rx="1.5" fill="#FF3DB8" filter="url(#ehgl)"><animate attributeName="x" values="62;910;62" dur="6s" repeatCount="indefinite"/></rect>
+  <polygon points="76,313 158,313 148,335 76,335" fill="#05031A" stroke="#FF3DB8" stroke-width="1.2" filter="url(#ehgl)"/>
+  <text x="88" y="328" font-size="11" letter-spacing="2" fill="#FF3DB8">STATUS</text>
+  <text class="l" x="80" y="352">CURRENT STATUS</text>
+  <text x="80" y="380" font-size="17" font-weight="700" fill="#E3C4FF">Bilgisayar Programcılığı — 2. sınıf</text>
+  <rect x="470" y="346" width="190" height="32" rx="2" fill="#FF3DB8" fill-opacity="0.1" stroke="#FF3DB8" stroke-width="1.4" filter="url(#ehgl)"/>
+  <text x="565" y="367" font-size="13" letter-spacing="3" text-anchor="middle" fill="#FF3DB8">ESKİŞEHİR • TR</text>
+  <text x="720" y="366" font-size="13" fill="#E3C4FF"><tspan fill="#FF3DB8">[sys]</tspan> session acquired<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.23;0.25;1" dur="12s" repeatCount="indefinite"/></text>
+  <text x="720" y="366" font-size="13" fill="#E3C4FF" opacity="0"><tspan fill="#B04DFF">[net]</tspan> node eskisehir online<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.27;0.48;0.5;1" dur="12s" repeatCount="indefinite"/></text>
+  <text x="720" y="366" font-size="13" fill="#E3C4FF" opacity="0"><tspan fill="#4D7CFF">[dev]</tspan> backend modules loaded<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.52;0.73;0.75;1" dur="12s" repeatCount="indefinite"/></text>
+  <text x="720" y="366" font-size="13" fill="#E3C4FF" opacity="0"><tspan fill="#FF3DB8">[ok]</tspan> system ready<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.75;0.77;1" dur="12s" repeatCount="indefinite"/></text>
 </svg>
