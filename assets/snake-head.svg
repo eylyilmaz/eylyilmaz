@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 80" width="1000" height="80" role="img" aria-label="Contribution snake">
+  <defs>
+    <linearGradient id="esT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
+    <filter id="esGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="esGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+  </defs>
+  <rect width="1000" height="80" fill="#06041A"/>
+  <rect width="1000" height="80" fill="url(#esGrid)"/>
+  <line x1="24" y1="0" x2="24" y2="80" stroke="#FF3DB8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 6"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
+  <line x1="24" y1="38" x2="50" y2="38" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="38" r="4" fill="#FF3DB8" filter="url(#esGlow)"/>
+  <rect x="50" y="10" width="926" height="56" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 20V10H60M966 10H976V20M50 56V66H60M966 66H976V56" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="32" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="3" fill="#8A7CC8" >04 — ACTIVITY</text>
+  <text x="82" y="56" font-family="'Courier New', Consolas, monospace" font-size="20" font-weight="700" fill="url(#esT)">&gt; snake.run</text>
+</svg>
