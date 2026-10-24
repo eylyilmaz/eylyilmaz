@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-label="Bağlantılar: GitHub, Portfolio, Gmail">
+  <defs>
+    <linearGradient id="ecT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
+    <filter id="ecGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="ecGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+  </defs>
+  <rect width="1000" height="200" fill="#06041A"/>
+  <rect width="1000" height="200" fill="url(#ecGrid)"/>
+  <line x1="24" y1="0" x2="24" y2="200" stroke="#FF3DB8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 6"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
+  <line x1="24" y1="40" x2="50" y2="40" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="40" r="4" fill="#FF3DB8" filter="url(#ecGlow)"/>
+  <rect x="50" y="10" width="926" height="176" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 20V10H60M966 10H976V20M50 176V186H60M966 186H976V176" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="40" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >05 — CONNECT</text>
+  <text x="82" y="70" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="url(#ecT)">&gt; connect.sh</text>
+  <text x="82" y="108" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#E3C4FF"><tspan fill="#FF3DB8">$</tspan> open github</text>
+  <text x="320" y="108" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#B04DFF">→</text>
+  <text x="350" y="108" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#FFD6F0">github.com/eylyilmaz</text>
+  <text x="82" y="138" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#E3C4FF"><tspan fill="#FF3DB8">$</tspan> open portfolio</text>
+  <text x="320" y="138" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#B04DFF">→</text>
+  <text x="350" y="138" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#FFD6F0">eylyilmaz.github.io</text>
+  <text x="82" y="168" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#E3C4FF"><tspan fill="#FF3DB8">$</tspan> send mail</text>
+  <text x="320" y="168" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#B04DFF">→</text>
+  <text x="350" y="168" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#FFD6F0">gmail</text>
+</svg>
