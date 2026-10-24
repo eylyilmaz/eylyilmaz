@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 486" width="1000" height="486" role="img" aria-label="Hakkımda ve teknolojiler: Anadolu Üniversitesi Biltek MYO Bilgisayar Programcılığı 2. sınıf öğrencisi, Eskişehir. Node.js, C#, ASP.NET Core, MySQL, Git, VS Code.">
+  <defs>
+    <linearGradient id="epG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF3DB8"/><stop offset="0.55" stop-color="#B04DFF"/><stop offset="1" stop-color="#4D7CFF"/></linearGradient>
+    <linearGradient id="epT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
+    <filter id="epGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="epGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+  </defs>
+  <rect width="1000" height="486" fill="#06041A"/>
+  <rect width="1000" height="486" fill="url(#epGrid)"/>
+  <line x1="24" y1="0" x2="24" y2="486" stroke="#FF3DB8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 6"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
+  <line x1="24" y1="40" x2="50" y2="40" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="40" r="4" fill="#FF3DB8" filter="url(#epGlow)"/>
+  <line x1="24" y1="276" x2="50" y2="276" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="276" r="4" fill="#FF3DB8" filter="url(#epGlow)"/>
+  <rect x="50" y="10" width="926" height="216" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 20V10H60M966 10H976V20M50 216V226H60M966 226H976V216" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="40" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >01 — ABOUT</text>
+  <text x="82" y="70" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="url(#epT)">&gt; about_me.exe</text>
+  <text x="82" y="106" font-family="'Courier New', Consolas, monospace" font-size="14" letter-spacing="0" fill="#E3C4FF" >Anadolu Üniversitesi Biltek MYO Bilgisayar Programcılığı 2. sınıf öğrencisiyim.</text>
+  <text x="82" y="130" font-family="'Courier New', Consolas, monospace" font-size="14" letter-spacing="0" fill="#E3C4FF" >Eskişehir’de yaşıyorum. Backend geliştirme (Node.js, C#, ASP.NET Core, MySQL)</text>
+  <text x="82" y="154" font-family="'Courier New', Consolas, monospace" font-size="14" letter-spacing="0" fill="#E3C4FF" >üzerine odaklanıyor, yeni sistemler kurmayı seviyorum.</text>
+  <rect x="82" y="172" width="250" height="30" rx="2" fill="#FF3DB8" fill-opacity="0.08" stroke="#FF3DB8" stroke-opacity="0.8"/>
+  <text x="207" y="192" font-family="'Courier New', Consolas, monospace" font-size="13" letter-spacing="2" text-anchor="middle" fill="#FF3DB8" filter="url(#epGlow)">YÜKSEK ONUR BELGESİ</text>
+  <text x="760" y="40" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="2" fill="#8A7CC8" >DWG NO.  EY-002</text>
+  <rect x="50" y="246" width="926" height="230" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 256V246H60M966 246H976V256M50 466V476H60M966 476H976V466" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="276" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >02 — SYSTEM STACK</text>
+  <text x="82" y="306" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="url(#epT)">&gt; tech_stack.sys</text>
+  <rect x="82" y="326" width="270" height="62" rx="2" fill="#06041A" fill-opacity="0.55" stroke="#FF3DB8" stroke-opacity="0.45"/>
+  <rect x="94" y="338" width="38" height="38" rx="2" fill="none" stroke="#FF3DB8" stroke-width="1.5" filter="url(#epGlow)"/>
+  <text x="113" y="363" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#FF3DB8">N</text>
+  <text x="146" y="356" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" fill="#E3C4FF">NODE.JS</text>
+  <text x="146" y="374" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A7CC8" >runtime</text>
+  <circle cx="334" cy="340" r="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.2;1" dur="2.9s" begin="-1.4s" repeatCount="indefinite"/></circle>
+  <rect x="378" y="326" width="270" height="62" rx="2" fill="#06041A" fill-opacity="0.55" stroke="#B04DFF" stroke-opacity="0.45"/>
+  <rect x="390" y="338" width="38" height="38" rx="2" fill="none" stroke="#B04DFF" stroke-width="1.5" filter="url(#epGlow)"/>
+  <text x="409" y="363" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#B04DFF">C#</text>
+  <text x="442" y="356" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" fill="#E3C4FF">C#</text>
+  <text x="442" y="374" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A7CC8" >language</text>
+  <circle cx="630" cy="340" r="3" fill="#B04DFF"><animate attributeName="opacity" values="1;0.2;1" dur="3.27s" begin="-1.77s" repeatCount="indefinite"/></circle>
+  <rect x="674" y="326" width="270" height="62" rx="2" fill="#06041A" fill-opacity="0.55" stroke="#4D7CFF" stroke-opacity="0.45"/>
+  <rect x="686" y="338" width="38" height="38" rx="2" fill="none" stroke="#4D7CFF" stroke-width="1.5" filter="url(#epGlow)"/>
+  <text x="705" y="363" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#4D7CFF">.N</text>
+  <text x="738" y="356" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" fill="#E3C4FF">ASP.NET CORE</text>
+  <text x="738" y="374" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A7CC8" >web framework</text>
+  <circle cx="926" cy="340" r="3" fill="#4D7CFF"><animate attributeName="opacity" values="1;0.2;1" dur="3.64s" begin="-2.14s" repeatCount="indefinite"/></circle>
+  <rect x="82" y="398" width="270" height="62" rx="2" fill="#06041A" fill-opacity="0.55" stroke="#B04DFF" stroke-opacity="0.45"/>
+  <rect x="94" y="410" width="38" height="38" rx="2" fill="none" stroke="#B04DFF" stroke-width="1.5" filter="url(#epGlow)"/>
+  <text x="113" y="435" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#B04DFF">DB</text>
+  <text x="146" y="428" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" fill="#E3C4FF">MYSQL</text>
+  <text x="146" y="446" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A7CC8" >database</text>
+  <circle cx="334" cy="412" r="3" fill="#B04DFF"><animate attributeName="opacity" values="1;0.2;1" dur="4.01s" begin="-2.51s" repeatCount="indefinite"/></circle>
+  <rect x="378" y="398" width="270" height="62" rx="2" fill="#06041A" fill-opacity="0.55" stroke="#4D7CFF" stroke-opacity="0.45"/>
+  <rect x="390" y="410" width="38" height="38" rx="2" fill="none" stroke="#4D7CFF" stroke-width="1.5" filter="url(#epGlow)"/>
+  <text x="409" y="435" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#4D7CFF">GT</text>
+  <text x="442" y="428" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" fill="#E3C4FF">GIT</text>
+  <text x="442" y="446" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A7CC8" >version control</text>
+  <circle cx="630" cy="412" r="3" fill="#4D7CFF"><animate attributeName="opacity" values="1;0.2;1" dur="4.38s" begin="-2.88s" repeatCount="indefinite"/></circle>
+  <rect x="674" y="398" width="270" height="62" rx="2" fill="#06041A" fill-opacity="0.55" stroke="#FF3DB8" stroke-opacity="0.45"/>
+  <rect x="686" y="410" width="38" height="38" rx="2" fill="none" stroke="#FF3DB8" stroke-width="1.5" filter="url(#epGlow)"/>
+  <text x="705" y="435" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#FF3DB8">VS</text>
+  <text x="738" y="428" font-family="'Courier New', Consolas, monospace" font-size="15" font-weight="700" fill="#E3C4FF">VS CODE</text>
+  <text x="738" y="446" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A7CC8" >editor</text>
+  <circle cx="926" cy="412" r="3" fill="#FF3DB8"><animate attributeName="opacity" values="1;0.2;1" dur="4.75s" begin="-3.25s" repeatCount="indefinite"/></circle>
+</svg>
