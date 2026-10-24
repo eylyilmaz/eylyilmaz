@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-label="Projeler: Sigorta Takip Sistemi (C# ASP.NET Core MVC, poliçe, müşteri ve süreç takibi), Sigorta Şirketi Web Sitesi, AI destekli yazılım geliştirme modülleri. Hepsi staj kapsamında.">
+  <defs>
+    <linearGradient id="erG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF3DB8"/><stop offset="0.55" stop-color="#B04DFF"/><stop offset="1" stop-color="#4D7CFF"/></linearGradient>
+    <linearGradient id="erT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD6F0"/><stop offset="1" stop-color="#E3C4FF"/></linearGradient>
+    <filter id="erGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="erGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8A6BFF" stroke-opacity="0.07"/></pattern>
+  </defs>
+  <rect width="1000" height="440" fill="#06041A"/>
+  <rect width="1000" height="440" fill="url(#erGrid)"/>
+  <line x1="24" y1="0" x2="24" y2="440" stroke="#FF3DB8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 6"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
+  <line x1="24" y1="38" x2="50" y2="38" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="38" r="4" fill="#FF3DB8" filter="url(#erGlow)"/>
+  <line x1="24" y1="108" x2="50" y2="108" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="108" r="4" fill="#FF3DB8" filter="url(#erGlow)"/>
+  <line x1="24" y1="326" x2="50" y2="326" stroke="#FF3DB8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="24" cy="326" r="4" fill="#FF3DB8" filter="url(#erGlow)"/>
+  <rect x="50" y="10" width="926" height="56" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 20V10H60M966 10H976V20M50 56V66H60M966 66H976V56" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="32" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="3" fill="#8A7CC8" >03 — SYSTEM LOG</text>
+  <text x="82" y="56" font-family="'Courier New', Consolas, monospace" font-size="20" font-weight="700" fill="url(#erT)">&gt; projects.log</text>
+  <rect x="50" y="80" width="926" height="206" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 90V80H60M966 80H976V90M50 276V286H60M966 286H976V276" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="108" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >INTERNSHIP BUILD — 01</text>
+  <text x="82" y="138" font-family="'Courier New', Consolas, monospace" font-size="22" font-weight="700" fill="url(#erT)">Sigorta Takip Sistemi</text>
+  <text x="82" y="160" font-family="'Courier New', Consolas, monospace" font-size="13" letter-spacing="0" fill="#8A7CC8" >C# • ASP.NET Core MVC — poliçe, müşteri ve süreç takibi</text>
+  <rect x="800" y="94" width="140" height="24" rx="2" fill="none" stroke="#B04DFF" stroke-opacity="0.8"/>
+  <text x="870" y="110" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" text-anchor="middle" fill="#B04DFF">STAJ PROJESİ</text>
+  <rect x="82" y="184" width="234" height="80" rx="2" fill="#B04DFF" fill-opacity="0.04" stroke="#B04DFF" stroke-opacity="0.85"/>
+  <text x="102" y="218" font-family="'Courier New', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#E3C4FF">POLİÇE</text>
+  <text x="102" y="242" font-family="'Courier New', Consolas, monospace" font-size="12" letter-spacing="1" fill="#8A7CC8" >poliçe takibi</text>
+  <rect x="388" y="184" width="234" height="80" rx="2" fill="#4D7CFF" fill-opacity="0.04" stroke="#4D7CFF" stroke-opacity="0.85"/>
+  <text x="408" y="218" font-family="'Courier New', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#E3C4FF">MÜŞTERİ</text>
+  <text x="408" y="242" font-family="'Courier New', Consolas, monospace" font-size="12" letter-spacing="1" fill="#8A7CC8" >müşteri takibi</text>
+  <rect x="694" y="184" width="234" height="80" rx="2" fill="#FF3DB8" fill-opacity="0.1" stroke="#FF3DB8" stroke-opacity="0.85" filter="url(#erGlow)"/>
+  <text x="714" y="218" font-family="'Courier New', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#E3C4FF">SÜREÇ</text>
+  <text x="714" y="242" font-family="'Courier New', Consolas, monospace" font-size="12" letter-spacing="1" fill="#8A7CC8" >süreç takibi</text>
+  <line x1="320" y1="224" x2="376" y2="224" stroke="#FF3DB8" stroke-width="1.5" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.2s" repeatCount="indefinite"/></line>
+  <polygon points="384,224 375,219 375,229" fill="#FF3DB8"/>
+  <line x1="626" y1="224" x2="682" y2="224" stroke="#FF3DB8" stroke-width="1.5" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.2s" repeatCount="indefinite"/></line>
+  <polygon points="690,224 681,219 681,229" fill="#FF3DB8"/>
+  <rect x="50" y="300" width="450" height="116" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M50 310V300H60M490 300H500V310M50 406V416H60M490 416H500V406" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="82" y="328" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >INTERNSHIP BUILD — 02</text>
+  <text x="82" y="362" font-family="'Courier New', Consolas, monospace" font-size="17" font-weight="700" fill="url(#erT)">Sigorta Şirketi Web Sitesi</text>
+  <text x="82" y="388" font-family="'Courier New', Consolas, monospace" font-size="12" letter-spacing="0" fill="#8A7CC8" >Sigorta şirketi için geliştirilen web sitesi.</text>
+  <rect x="388" y="312" width="86" height="22" rx="2" fill="none" stroke="#B04DFF" stroke-opacity="0.8"/>
+  <text x="431" y="327" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" text-anchor="middle" fill="#B04DFF">STAJ</text>
+  <rect x="526" y="300" width="450" height="116" rx="3" fill="#0A0724" stroke="#2A1FFF" stroke-opacity="0.55"/>
+  <path d="M526 310V300H536M966 300H976V310M526 406V416H536M966 416H976V406" fill="none" stroke="#FF3DB8" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="558" y="328" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8A7CC8" >INTERNSHIP BUILD — 03</text>
+  <text x="558" y="362" font-family="'Courier New', Consolas, monospace" font-size="17" font-weight="700" fill="url(#erT)">AI Destekli Geliştirme Modülleri</text>
+  <text x="558" y="388" font-family="'Courier New', Consolas, monospace" font-size="12" letter-spacing="0" fill="#8A7CC8" >AI destekli yazılım geliştirme modülleri.</text>
+  <rect x="864" y="312" width="86" height="22" rx="2" fill="none" stroke="#B04DFF" stroke-opacity="0.8"/>
+  <text x="907" y="327" font-family="'Courier New', Consolas, monospace" font-size="11" letter-spacing="3" text-anchor="middle" fill="#B04DFF">STAJ</text>
+</svg>
