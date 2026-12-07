@@ -87,7 +87,7 @@ for (const s of shards) {
 
 // ---- kilitli (private) shard'lar
 const locked = [
-  { x: 10, title: 'Dizge', desc: 'Takip ve tahsilat çalışma alanı', note: 'YZ Destekli Kodlama dersi projesi', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
+  { x: 10, title: 'Dizge', desc: 'Takip ve tahsilat çalışma alanı', note: 'Sigorta Takip’in devamı · geliştiriliyor', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
   { x: 510, title: 'Sigorta Takip Sistemi', desc: 'Poliçe, müşteri ve süreç takibi', note: 'Kişisel proje', tech: 'C# · ASP.NET Core MVC', a: '#7FF6FF' },
 ];
 const lockShape = x => `M${x + 34} 10 H${x + 458} L${x + 480} 32 V170 H${x + 34} L${x + 22} 158 V22z`;
