@@ -19,8 +19,6 @@
 <img src="./assets/title-trace.svg" alt="Trace — katkı aktivitesi" width="100%"/>
 <img src="./assets/trace.svg" alt="Katkı silüeti: her bina bir hafta, her pencere katkı yapılan bir gün" width="100%"/>
 
-<br/><br/>
-
 <a href="https://github.com/eylyilmaz"><img src="./assets/btn-github.svg" alt="GitHub: eylyilmaz" width="24%"/></a>
 <a href="https://eylyilmaz.github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolyo: eylyilmaz.github.io" width="24%"/></a>
 <a href="https://www.linkedin.com/in/eyl%C3%BCl-y%C4%B1lmaz-799178452/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Eylül Yılmaz" width="24%"/></a>
