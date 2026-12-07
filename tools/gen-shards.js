@@ -14,8 +14,8 @@ const shards = [
   {
     file: 'shard-vizyon.svg', idx: '02', a: '#7FF6FF', b: '#B79CFF',
     title: 'Vizyon', desc: ['Film & dizi keşif', 'uygulaması (statik)'],
-    payload: ['HTML · CSS · JS', 'TMDB API', 'tür filtresi · Anime/Asya', '“Ne İzlesem?” sihirbazı'],
-    host: 'eylyilmaz.github.io/vizyon',
+    payload: ['HTML · CSS · JS', 'TMDB API', 'tür filtresi · arama', '“Ne İzlesem?” sihirbazı'],
+    host: 'eylyilmaz.github.io/vizyon', link: '▸ v1 · devamı: Vizyon v2',
   },
   {
     file: 'shard-portfolio.svg', idx: '03', a: '#FF4FD8', b: '#B79CFF',
@@ -64,6 +64,7 @@ for (const s of shards) {
 
   <text x="30" y="36" font-size="10" fill="${s.a}" letter-spacing="3">DATA SHARD</text>
   ${s.featured ? `<text x="30" y="52" font-size="10" fill="#FCEE0A" letter-spacing="2">★ FEATURED</text>` : ''}
+  ${s.link ? `<text x="30" y="52" font-size="10" fill="#FCEE0A" letter-spacing="1">${esc(s.link)}</text>` : ''}
   <text x="290" y="112" font-size="72" font-weight="700" fill="none" stroke="url(#edge)" stroke-width="1.4" text-anchor="end" opacity=".85">${s.idx}</text>
 
   <text x="30" y="158" font-size="27" font-weight="700" fill="${s.a}" class="rgb1">${esc(s.title)}</text>

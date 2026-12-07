@@ -30,6 +30,7 @@
 
   <text x="30" y="36" font-size="10" fill="#FF4FD8" letter-spacing="3">DATA SHARD</text>
   
+  
   <text x="290" y="112" font-size="72" font-weight="700" fill="none" stroke="url(#edge)" stroke-width="1.4" text-anchor="end" opacity=".85">03</text>
 
   <text x="30" y="158" font-size="27" font-weight="700" fill="#FF4FD8" class="rgb1">Portfolyo</text>

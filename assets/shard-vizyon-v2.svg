@@ -30,6 +30,7 @@
 
   <text x="30" y="36" font-size="10" fill="#7FF6FF" letter-spacing="3">DATA SHARD</text>
   <text x="30" y="52" font-size="10" fill="#FCEE0A" letter-spacing="2">★ FEATURED</text>
+  
   <text x="290" y="112" font-size="72" font-weight="700" fill="none" stroke="url(#edge)" stroke-width="1.4" text-anchor="end" opacity=".85">01</text>
 
   <text x="30" y="158" font-size="27" font-weight="700" fill="#7FF6FF" class="rgb1">Vizyon v2</text>
