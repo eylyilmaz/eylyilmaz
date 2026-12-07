@@ -3,7 +3,6 @@
 <a href="https://eylyilmaz.github.io"><img src="./assets/boot.svg" alt="Eylül Yılmaz — Backend Developer. Anadolu Üniversitesi Biltek MYO, Arka-Yüz Yazılım Geliştirme 2. sınıf, Eskişehir." width="100%"/></a>
 <img src="./assets/title-cyberware.svg" alt="Cyberware — yetenekler" width="100%"/>
 <img src="./assets/breach.svg" alt="Yetenekler: Node.js, Express, Git, GitHub Actions, C#, ASP.NET Core, MySQL" width="100%"/>
-
 <img src="./assets/title-netrun.svg" alt="Netrun — backend nasıl çalışır" width="100%"/>
 <img src="./assets/pipeline.svg" alt="İstemci (HTML, CSS, JS) → API (Node.js / Express, C# / ASP.NET Core) → Veritabanı (MySQL, TiDB Cloud)" width="100%"/>
 
