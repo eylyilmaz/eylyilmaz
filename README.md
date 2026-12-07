@@ -13,6 +13,7 @@
 <a href="https://eylyilmaz.github.io/vizyon/"><img src="./assets/shard-vizyon.svg" alt="Vizyon — film ve dizi keşif uygulaması" width="32%"/></a>
 <a href="https://eylyilmaz.github.io"><img src="./assets/shard-portfolio.svg" alt="Portfolyo — kişisel web sitesi" width="32%"/></a>
 <img src="./assets/shards-locked.svg" alt="Private projeler: Dizge ve Sigorta Takip Sistemi" width="100%"/>
+<img src="./assets/shard-partial.svg" alt="Sigorta Şirketi Sitesi — kısmen yayında: ailemin sigorta acentesi için kodladığım site; teklif alma bölümü acentenin yayındaki sitesinde kullanılıyor" width="100%"/>
 
 <sub>kaynak kod: <a href="https://github.com/eylyilmaz/vizyon-v2">vizyon-v2</a> · <a href="https://github.com/eylyilmaz/vizyon">vizyon</a> · <a href="https://github.com/eylyilmaz/eylyilmaz.github.io">eylyilmaz.github.io</a> — Render sunucusu ilk açılışta 30-60 sn uyanabilir</sub>
 
