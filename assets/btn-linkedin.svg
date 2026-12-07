@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" width="240" height="52" role="img" aria-label="LINKEDIN: Eylül Yılmaz">
+  <defs><filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <style>text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace}.p{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}</style>
+  <path d="M10 4 H226 L236 14 V48 H14 L4 38 V4z" fill="#0B0A22" stroke="#B79CFF" stroke-width="1.4" filter="url(#g)"/>
+  <rect x="4" y="4" width="4" height="34" fill="#B79CFF"/>
+  <circle cx="22" cy="26" r="3.5" fill="#B79CFF" class="p"/>
+  <text x="34" y="22" font-size="9" fill="#B79CFF" letter-spacing="2.5" font-weight="700">LINKEDIN</text>
+  <text x="34" y="38" font-size="12" fill="#EAF6FF">Eylül Yılmaz</text>
+  <text x="224" y="38" font-size="11" fill="#B79CFF" text-anchor="end">▶</text>
+</svg>

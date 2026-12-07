@@ -23,10 +23,10 @@
 
 <br/><br/>
 
-<a href="https://github.com/eylyilmaz"><img src="https://img.shields.io/badge/GitHub-eylyilmaz-7FF6FF?style=for-the-badge&logo=github&logoColor=7FF6FF&labelColor=0B0A22" alt="GitHub"/></a>
-<a href="https://eylyilmaz.github.io"><img src="https://img.shields.io/badge/Portfolyo-eylyilmaz.github.io-FF4FD8?style=for-the-badge&logo=googlechrome&logoColor=FF4FD8&labelColor=0B0A22" alt="Portfolyo"/></a>
-<a href="https://www.linkedin.com/in/eyl%C3%BCl-y%C4%B1lmaz-799178452/"><img src="https://img.shields.io/badge/LinkedIn-Eyl%C3%BCl_Y%C4%B1lmaz-B79CFF?style=for-the-badge&labelColor=0B0A22" alt="LinkedIn"/></a>
-<a href="mailto:eyluuly@hotmail.com"><img src="https://img.shields.io/badge/Mail-eyluuly@hotmail.com-FCEE0A?style=for-the-badge&labelColor=0B0A22" alt="E-posta: eyluuly@hotmail.com"/></a>
+<a href="https://github.com/eylyilmaz"><img src="./assets/btn-github.svg" alt="GitHub: eylyilmaz" width="24%"/></a>
+<a href="https://eylyilmaz.github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolyo: eylyilmaz.github.io" width="24%"/></a>
+<a href="https://www.linkedin.com/in/eyl%C3%BCl-y%C4%B1lmaz-799178452/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Eylül Yılmaz" width="24%"/></a>
+<a href="mailto:eyluuly@hotmail.com"><img src="./assets/btn-mail.svg" alt="E-posta: eyluuly@hotmail.com" width="24%"/></a>
 
 <img src="./assets/moon.svg" alt="To the moon, one commit at a time — end of line" width="100%"/>
 
