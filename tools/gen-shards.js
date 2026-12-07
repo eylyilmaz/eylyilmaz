@@ -87,9 +87,9 @@ for (const s of shards) {
 
 // ---- kilitli (private) shard'lar
 const locked = [
-  { x: 10, title: 'Dizge', lines: ['Takip ve tahsilat çalışma alanı. Sigorta', 'Takip Sistemi’ni Node.js ile ileri taşıyan', 'yeni sürüm.'], note: 'Geliştiriliyor', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
-  { x: 510, title: 'Sigorta Takip Sistemi', lines: ['Poliçe, müşteri ve süreç takibini tek', 'yerden yöneten web tabanlı sigorta', 'yönetim sistemi.'], note: 'Kişisel proje', tech: 'C# · ASP.NET Core MVC · EF Core · MySQL', a: '#7FF6FF' },
-  { x: 260, y: 222, partial: true, title: 'Sigorta Şirketi Sitesi', lines: ['Ailemin sigorta acentesi için kodladığım', 'site. Teklif formu, acentenin yayındaki', 'sitesinde kullanılıyor.'], note: 'Kısmen yayında', tech: 'HTML · CSS · JavaScript', a: '#FCEE0A' },
+  { x: 510, title: 'Dizge', lines: ['Takip ve tahsilat çalışma alanı. Sigorta', 'Takip Sistemi’ni Node.js ile ileri taşıyan', 'yeni sürüm.'], note: 'Geliştiriliyor', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
+  { x: 10, title: 'Sigorta Takip Sistemi', lines: ['Poliçe, müşteri ve süreç takibini tek', 'yerden yöneten web tabanlı sigorta', 'yönetim sistemi.'], note: 'Kişisel proje', tech: 'C# · ASP.NET Core MVC · EF Core · MySQL', a: '#7FF6FF' },
+  { x: 260, y: 222, partial: true, title: 'Sigorta Şirketi Sitesi', lines: ['Ailemin sigorta acentesi için kodladığım', 'site. SSL ve hosting nedeniyle yayındaki', 'sitede yalnızca teklif formum kullanılıyor.'], note: 'Kısmen yayında', tech: 'HTML · CSS · JavaScript', a: '#FCEE0A' },
 ];
 const lockShape = x => `M${x + 34} 10 H${x + 458} L${x + 480} 32 V212 H${x + 34} L${x + 22} 200 V22z`;
 let body = '';
@@ -120,7 +120,14 @@ locked.forEach((l, i) => {
   </g>
   </g>`;
 });
-const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 444" width="1000" height="444" role="img" aria-label="Private projeler: Dizge — Sigorta Takip Sistemi’ni Node.js ile ileri taşıyan takip ve tahsilat çalışma alanı, geliştiriliyor; Sigorta Takip Sistemi — poliçe, müşteri ve süreç takibi yapan web tabanlı sigorta yönetim sistemi, kişisel proje; Sigorta Şirketi Sitesi — ailemin sigorta acentesi için kodladığım site, teklif formu yayındaki sitede kullanılıyor, kısmen yayında">
+// Sigorta Takip → Dizge bağlantısı (Dizge onun yeni sürümü)
+body += `
+  <g class="link">
+    <path d="M255 212 V221 H755 V212" fill="none" stroke="#FCEE0A" stroke-width="1.5" stroke-dasharray="4 3" stroke-opacity=".7" class="flow"/>
+    <rect x="452" y="213" width="106" height="16" rx="3" fill="#04030B" stroke="#FCEE0A" stroke-width="1"/>
+    <text x="505" y="225" font-size="10" font-weight="700" fill="#FCEE0A" text-anchor="middle" letter-spacing="1.5">v2 · DEVAMI ›</text>
+  </g>`;
+const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 444" width="1000" height="444" role="img" aria-label="Private projeler: Sigorta Takip Sistemi ve onun yeni sürümü Dizge. Dizge — Sigorta Takip Sistemi’ni Node.js ile ileri taşıyan takip ve tahsilat çalışma alanı, geliştiriliyor; Sigorta Takip Sistemi — poliçe, müşteri ve süreç takibi yapan web tabanlı sigorta yönetim sistemi, kişisel proje; Sigorta Şirketi Sitesi — ailemin sigorta acentesi için kodladığım site, teklif formu yayındaki sitede kullanılıyor, kısmen yayında">
   <defs>
     <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="10" fill="#B79CFF" opacity=".05"/></pattern>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -129,6 +136,7 @@ const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 444
     text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
     .scr0a,.scr1a{animation:sa .9s steps(1) infinite}.scr0b,.scr1b{animation:sb .9s steps(1) infinite}
     .scr1a,.scr1b{animation-delay:-.4s}
+    .flow{animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-7}}
     .half{animation:half 2.6s ease-in-out infinite}@keyframes half{50%{opacity:.45}}
     @keyframes sa{50%{opacity:0}}@keyframes sb{0%{opacity:0}50%{opacity:1}}
     .gl{animation:gl 5s steps(1) infinite}@keyframes gl{0%,100%{transform:none}93%{transform:translateX(3px)}95%{transform:translateX(-2px)}97%{transform:none}}
