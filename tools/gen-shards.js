@@ -87,13 +87,13 @@ for (const s of shards) {
 
 // ---- kilitli (private) shard'lar
 const locked = [
-  { x: 10, title: 'Dizge', desc: 'Takip ve tahsilat çalışma alanı', note: 'Sigorta Takip’in devamı · geliştiriliyor', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
-  { x: 510, title: 'Sigorta Takip Sistemi', desc: 'Poliçe, müşteri ve süreç takibi', note: 'Kişisel proje', tech: 'C# · ASP.NET Core MVC', a: '#7FF6FF' },
+  { x: 10, title: 'Dizge', lines: ['Takip ve tahsilat çalışma alanı. Sigorta', 'Takip Sistemi’ni Node.js ile ileri taşıyan', 'yeni sürüm.'], note: 'Geliştiriliyor', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
+  { x: 510, title: 'Sigorta Takip Sistemi', lines: ['Poliçe, müşteri ve süreç takibini tek', 'yerden yöneten web tabanlı sigorta', 'yönetim sistemi.'], note: 'Kişisel proje', tech: 'C# · ASP.NET Core MVC · EF Core · MySQL', a: '#7FF6FF' },
 ];
-const lockShape = x => `M${x + 34} 10 H${x + 458} L${x + 480} 32 V170 H${x + 34} L${x + 22} 158 V22z`;
+const lockShape = x => `M${x + 34} 10 H${x + 458} L${x + 480} 32 V212 H${x + 34} L${x + 22} 200 V22z`;
 let body = '';
 locked.forEach((l, i) => {
-  const pins = Array.from({ length: 6 }, (_, j) => `<rect x="${l.x}" y="${30 + j * 22}" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/>`).join('');
+  const pins = Array.from({ length: 8 }, (_, j) => `<rect x="${l.x}" y="${30 + j * 22}" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/>`).join('');
   body += `
   <path d="${lockShape(l.x)}" fill="#0A0820" stroke="${l.a}" stroke-opacity=".55" stroke-dasharray="6 4"/>
   <path d="${lockShape(l.x)}" fill="url(#hatch)"/>
@@ -103,9 +103,9 @@ locked.forEach((l, i) => {
     <g class="scr${i}a"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x7A·E9·1C·██·55</text></g>
     <g class="scr${i}b"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x██·BD·7A·E9·██</text></g>
     <text x="0" y="80" font-size="24" font-weight="700" fill="#EAF6FF" class="gl" style="animation-delay:${i * 1.7}s">${esc(l.title)}</text>
-    <text x="0" y="104" font-size="12" fill="#C3CBEE">${esc(l.desc)}</text>
-    <text x="0" y="124" font-size="11" fill="#8C86C9">${esc(l.note)}</text>
-    <text x="0" y="152" font-size="11" fill="${l.a}">${esc(l.tech)}</text>
+    ${l.lines.map((t, k) => `<text x="0" y="${106 + k * 19}" font-size="12" fill="#C3CBEE">${esc(t)}</text>`).join("")}
+    <text x="0" y="172" font-size="11" fill="#8C86C9">${esc(l.note)}</text>
+    <text x="0" y="196" font-size="11" fill="${l.a}">${esc(l.tech)}</text>
     <g transform="translate(398 70)" fill="none" stroke="#FF4FD8" stroke-width="1.8" filter="url(#glow)">
       <path d="M-9 0 V-8 a9 9 0 0 1 18 0 V0"/><rect x="-13" y="0" width="26" height="20" rx="2"/>
       <circle cx="0" cy="9" r="2.4" fill="#FF4FD8" stroke="none"/>
@@ -113,7 +113,7 @@ locked.forEach((l, i) => {
     <text x="398" y="112" font-size="9" fill="#FF4FD8" text-anchor="middle" letter-spacing="2">PRIVATE</text>
   </g>`;
 });
-const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="1000" height="180" role="img" aria-label="Private projeler: Dizge — takip ve tahsilat çalışma alanı; Sigorta Takip Sistemi — kişisel proje">
+const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-label="Private projeler: Dizge — Sigorta Takip Sistemi’ni Node.js ile ileri taşıyan takip ve tahsilat çalışma alanı, geliştiriliyor; Sigorta Takip Sistemi — poliçe, müşteri ve süreç takibi yapan web tabanlı sigorta yönetim sistemi, kişisel proje">
   <defs>
     <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="10" fill="#B79CFF" opacity=".05"/></pattern>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
