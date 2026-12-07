@@ -23,7 +23,6 @@
 <a href="https://eylyilmaz.github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolyo: eylyilmaz.github.io" width="24%"/></a>
 <a href="https://www.linkedin.com/in/eyl%C3%BCl-y%C4%B1lmaz-799178452/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Eylül Yılmaz" width="24%"/></a>
 <a href="mailto:eyluuly@hotmail.com"><img src="./assets/btn-mail.svg" alt="E-posta: eyluuly@hotmail.com" width="24%"/></a>
-
 <img src="./assets/moon.svg" alt="To the moon, one commit at a time — end of line" width="100%"/>
 
 </div>
