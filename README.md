@@ -1,7 +1,6 @@
 <div align="center">
 
 <a href="https://eylyilmaz.github.io"><img src="./assets/boot.svg" alt="Eylül Yılmaz — Backend Developer. Anadolu Üniversitesi Biltek MYO, Arka-Yüz Yazılım Geliştirme 2. sınıf, Eskişehir." width="100%"/></a>
-
 <img src="./assets/title-cyberware.svg" alt="Cyberware — yetenekler" width="100%"/>
 <img src="./assets/breach.svg" alt="Yetenekler: Node.js, Express, Git, GitHub Actions, C#, ASP.NET Core, MySQL" width="100%"/>
 
