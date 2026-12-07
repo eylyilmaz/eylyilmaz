@@ -16,8 +16,6 @@
 
 <sub>kaynak kod: <a href="https://github.com/eylyilmaz/vizyon-v2">vizyon-v2</a> · <a href="https://github.com/eylyilmaz/vizyon">vizyon</a> · <a href="https://github.com/eylyilmaz/eylyilmaz.github.io">eylyilmaz.github.io</a> — Render sunucusu ilk açılışta 30-60 sn uyanabilir</sub>
 
-<br/><br/>
-
 <img src="./assets/title-trace.svg" alt="Trace — katkı aktivitesi" width="100%"/>
 <img src="./assets/trace.svg" alt="Katkı silüeti: her bina bir hafta, her pencere katkı yapılan bir gün" width="100%"/>
 
