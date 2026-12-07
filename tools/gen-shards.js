@@ -89,31 +89,38 @@ for (const s of shards) {
 const locked = [
   { x: 10, title: 'Dizge', lines: ['Takip ve tahsilat çalışma alanı. Sigorta', 'Takip Sistemi’ni Node.js ile ileri taşıyan', 'yeni sürüm.'], note: 'Geliştiriliyor', tech: 'Node.js · Express · MySQL', a: '#B79CFF' },
   { x: 510, title: 'Sigorta Takip Sistemi', lines: ['Poliçe, müşteri ve süreç takibini tek', 'yerden yöneten web tabanlı sigorta', 'yönetim sistemi.'], note: 'Kişisel proje', tech: 'C# · ASP.NET Core MVC · EF Core · MySQL', a: '#7FF6FF' },
+  { x: 260, y: 222, partial: true, title: 'Sigorta Şirketi Sitesi', lines: ['Ailemin sigorta acentesi için kodladığım', 'site. Teklif formu, acentenin yayındaki', 'sitesinde kullanılıyor.'], note: 'Kısmen yayında', tech: 'HTML · CSS · JavaScript', a: '#FCEE0A' },
 ];
 const lockShape = x => `M${x + 34} 10 H${x + 458} L${x + 480} 32 V212 H${x + 34} L${x + 22} 200 V22z`;
 let body = '';
 locked.forEach((l, i) => {
   const pins = Array.from({ length: 8 }, (_, j) => `<rect x="${l.x}" y="${30 + j * 22}" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/>`).join('');
   body += `
-  <path d="${lockShape(l.x)}" fill="#0A0820" stroke="${l.a}" stroke-opacity=".55" stroke-dasharray="6 4"/>
+  <g transform="translate(0 ${l.y || 0})">
+  <path d="${lockShape(l.x)}" fill="#0A0820" stroke="${l.a}" stroke-opacity=".55"${l.partial ? "" : " stroke-dasharray=\"6 4\""}/>
   <path d="${lockShape(l.x)}" fill="url(#hatch)"/>
   ${pins}
   <g transform="translate(${l.x + 50} 0)">
-    <text x="0" y="40" font-size="10" fill="#FF4FD8" letter-spacing="3">ENCRYPTED SHARD</text>
-    <g class="scr${i}a"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x7A·E9·1C·██·55</text></g>
-    <g class="scr${i}b"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x██·BD·7A·E9·██</text></g>
+    <text x="0" y="40" font-size="10" fill="#FF4FD8" letter-spacing="3">${l.partial ? "PARTIAL SYNC" : "ENCRYPTED SHARD"}</text>
+    ${l.partial ? "" : `<g class="scr${i}a"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x7A·E9·1C·██·55</text></g>
+    <g class="scr${i}b"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x██·BD·7A·E9·██</text></g>`}
     <text x="0" y="80" font-size="24" font-weight="700" fill="#EAF6FF" class="gl" style="animation-delay:${i * 1.7}s">${esc(l.title)}</text>
     ${l.lines.map((t, k) => `<text x="0" y="${106 + k * 19}" font-size="12" fill="#C3CBEE">${esc(t)}</text>`).join("")}
     <text x="0" y="172" font-size="11" fill="#8C86C9">${esc(l.note)}</text>
     <text x="0" y="196" font-size="11" fill="${l.a}">${esc(l.tech)}</text>
-    <g transform="translate(398 70)" fill="none" stroke="#FF4FD8" stroke-width="1.8" filter="url(#glow)">
+    ${l.partial ? `<g transform="translate(398 70)" filter="url(#glow)">
+      <rect x="-22" y="-14" width="44" height="34" rx="3" fill="none" stroke="#FCEE0A" stroke-width="1.8"/>
+      <rect x="-18" y="-10" width="18" height="26" rx="1.5" fill="#FCEE0A" class="half"/>
+    </g>
+    <text x="398" y="112" font-size="9" fill="#FCEE0A" text-anchor="middle" letter-spacing="2">KISMEN</text>` : `<g transform="translate(398 70)" fill="none" stroke="#FF4FD8" stroke-width="1.8" filter="url(#glow)">
       <path d="M-9 0 V-8 a9 9 0 0 1 18 0 V0"/><rect x="-13" y="0" width="26" height="20" rx="2"/>
       <circle cx="0" cy="9" r="2.4" fill="#FF4FD8" stroke="none"/>
     </g>
-    <text x="398" y="112" font-size="9" fill="#FF4FD8" text-anchor="middle" letter-spacing="2">PRIVATE</text>
+    <text x="398" y="112" font-size="9" fill="#FF4FD8" text-anchor="middle" letter-spacing="2">PRIVATE</text>`}
+  </g>
   </g>`;
 });
-const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-label="Private projeler: Dizge — Sigorta Takip Sistemi’ni Node.js ile ileri taşıyan takip ve tahsilat çalışma alanı, geliştiriliyor; Sigorta Takip Sistemi — poliçe, müşteri ve süreç takibi yapan web tabanlı sigorta yönetim sistemi, kişisel proje">
+const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 444" width="1000" height="444" role="img" aria-label="Private projeler: Dizge — Sigorta Takip Sistemi’ni Node.js ile ileri taşıyan takip ve tahsilat çalışma alanı, geliştiriliyor; Sigorta Takip Sistemi — poliçe, müşteri ve süreç takibi yapan web tabanlı sigorta yönetim sistemi, kişisel proje; Sigorta Şirketi Sitesi — ailemin sigorta acentesi için kodladığım site, teklif formu yayındaki sitede kullanılıyor, kısmen yayında">
   <defs>
     <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="10" fill="#B79CFF" opacity=".05"/></pattern>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -122,6 +129,7 @@ const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222
     text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
     .scr0a,.scr1a{animation:sa .9s steps(1) infinite}.scr0b,.scr1b{animation:sb .9s steps(1) infinite}
     .scr1a,.scr1b{animation-delay:-.4s}
+    .half{animation:half 2.6s ease-in-out infinite}@keyframes half{50%{opacity:.45}}
     @keyframes sa{50%{opacity:0}}@keyframes sb{0%{opacity:0}50%{opacity:1}}
     .gl{animation:gl 5s steps(1) infinite}@keyframes gl{0%,100%{transform:none}93%{transform:translateX(3px)}95%{transform:translateX(-2px)}97%{transform:none}}
   </style>${body}
@@ -130,39 +138,3 @@ const lockedSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222
 fs.writeFileSync(out('shards-locked.svg'), lockedSvg);
 console.log('shard dosyaları yazıldı');
 
-// ---- kısmen yayında: Sigorta Şirketi Sitesi
-{
-  const lines = [
-    'Ailemin sigorta acentesi için HTML, CSS ve JavaScript ile kodladığım kurumsal site.',
-    'En önemli parçası: sigorta türüne göre alanları değişen, talebi doğrudan WhatsApp’a ileten teklif formu.',
-    'Yayındaki site SSL ve hosting desteği nedeniyle staj yaptığım firmanın hazır altyapısında kaldı;',
-    'tasarımımdan teklif alma bölümünü bu altyapıya uyarlayarak kullanıma aldım.',
-  ];
-  const a = '#FCEE0A';
-  const shape = 'M44 10 H958 L980 32 V196 H44 L32 184 V22z';
-  const pins = Array.from({ length: 7 }, (_, j) => `<rect x="10" y="${30 + j * 22}" width="18" height="12" rx="1.5" fill="${j < 4 ? a : '#3A3560'}" fill-opacity="${j < 4 ? '.7' : '.8'}"/>`).join('');
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 206" width="1000" height="206" role="img" aria-label="Sigorta Şirketi Sitesi — kısmen yayında. ${esc(lines.join(' '))}">
-  <defs><filter id="pg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-  <style>
-    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
-    .bar{animation:bar 2.6s ease-in-out infinite}@keyframes bar{0%,100%{opacity:1}50%{opacity:.45}}
-    .gl{animation:gl 6s steps(1) infinite}@keyframes gl{0%,100%{transform:none}93%{transform:translateX(3px)}95%{transform:translateX(-2px)}97%{transform:none}}
-  </style>
-  <path d="${shape}" fill="#0A0820" stroke="${a}" stroke-opacity=".6"/>
-  ${pins}
-  <g transform="translate(60 0)">
-    <text x="0" y="40" font-size="10" fill="#FF4FD8" letter-spacing="3">PARTIAL SYNC</text>
-    <text x="0" y="74" font-size="24" font-weight="700" fill="#EAF6FF" class="gl">Sigorta Şirketi Sitesi</text>
-    ${lines.map((l, i) => `<text x="0" y="${102 + i * 19}" font-size="12" fill="${i === 1 ? '#EAF6FF' : '#C3CBEE'}">${esc(l)}</text>`).join('\n    ')}
-    <text x="0" y="186" font-size="11" fill="#7FF6FF">HTML · CSS · JavaScript</text>
-  </g>
-  <g transform="translate(812 26)">
-    <rect x="0" y="0" width="150" height="26" rx="3" fill="none" stroke="${a}" stroke-width="1.4" filter="url(#pg)"/>
-    <rect x="4" y="4" width="71" height="18" rx="2" fill="${a}" class="bar"/>
-    <text x="113" y="17" font-size="10" font-weight="700" fill="${a}" text-anchor="middle" letter-spacing="1">KISMEN</text>
-    <text x="150" y="44" font-size="9" fill="#8C86C9" text-anchor="end" letter-spacing="2">YAYINDA</text>
-  </g>
-</svg>
-`;
-  fs.writeFileSync(out('shard-partial.svg'), svg);
-}
