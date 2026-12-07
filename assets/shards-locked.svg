@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="1000" height="180" role="img" aria-label="Private projeler: Dizge — takip ve tahsilat çalışma alanı; Sigorta Takip Sistemi — kişisel proje">
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="10" fill="#B79CFF" opacity=".05"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+    .scr0a,.scr1a{animation:sa .9s steps(1) infinite}.scr0b,.scr1b{animation:sb .9s steps(1) infinite}
+    .scr1a,.scr1b{animation-delay:-.4s}
+    @keyframes sa{50%{opacity:0}}@keyframes sb{0%{opacity:0}50%{opacity:1}}
+    .gl{animation:gl 5s steps(1) infinite}@keyframes gl{0%,100%{transform:none}93%{transform:translateX(3px)}95%{transform:translateX(-2px)}97%{transform:none}}
+  </style>
+  <path d="M44 10 H468 L490 32 V170 H44 L32 158 V22z" fill="#0A0820" stroke="#B79CFF" stroke-opacity=".55" stroke-dasharray="6 4"/>
+  <path d="M44 10 H468 L490 32 V170 H44 L32 158 V22z" fill="url(#hatch)"/>
+  <rect x="10" y="30" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="10" y="52" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="10" y="74" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="10" y="96" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="10" y="118" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="10" y="140" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/>
+  <g transform="translate(60 0)">
+    <text x="0" y="40" font-size="10" fill="#FF4FD8" letter-spacing="3">ENCRYPTED SHARD</text>
+    <g class="scr0a"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x7A·E9·1C·██·55</text></g>
+    <g class="scr0b"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x██·BD·7A·E9·██</text></g>
+    <text x="0" y="80" font-size="24" font-weight="700" fill="#EAF6FF" class="gl" style="animation-delay:0s">Dizge</text>
+    <text x="0" y="104" font-size="12" fill="#C3CBEE">Takip ve tahsilat çalışma alanı</text>
+    <text x="0" y="124" font-size="11" fill="#8C86C9">YZ Destekli Kodlama dersi projesi</text>
+    <text x="0" y="152" font-size="11" fill="#B79CFF">Node.js · Express · MySQL</text>
+    <g transform="translate(398 70)" fill="none" stroke="#FF4FD8" stroke-width="1.8" filter="url(#glow)">
+      <path d="M-9 0 V-8 a9 9 0 0 1 18 0 V0"/><rect x="-13" y="0" width="26" height="20" rx="2"/>
+      <circle cx="0" cy="9" r="2.4" fill="#FF4FD8" stroke="none"/>
+    </g>
+    <text x="398" y="112" font-size="9" fill="#FF4FD8" text-anchor="middle" letter-spacing="2">PRIVATE</text>
+  </g>
+  <path d="M544 10 H968 L990 32 V170 H544 L532 158 V22z" fill="#0A0820" stroke="#7FF6FF" stroke-opacity=".55" stroke-dasharray="6 4"/>
+  <path d="M544 10 H968 L990 32 V170 H544 L532 158 V22z" fill="url(#hatch)"/>
+  <rect x="510" y="30" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="510" y="52" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="510" y="74" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="510" y="96" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="510" y="118" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/><rect x="510" y="140" width="18" height="12" rx="1.5" fill="#FCEE0A" fill-opacity=".45"/>
+  <g transform="translate(560 0)">
+    <text x="0" y="40" font-size="10" fill="#FF4FD8" letter-spacing="3">ENCRYPTED SHARD</text>
+    <g class="scr1a"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x7A·E9·1C·██·55</text></g>
+    <g class="scr1b"><text x="160" y="40" font-size="10" fill="#8C86C9" letter-spacing="1">0x██·BD·7A·E9·██</text></g>
+    <text x="0" y="80" font-size="24" font-weight="700" fill="#EAF6FF" class="gl" style="animation-delay:1.7s">Sigorta Takip Sistemi</text>
+    <text x="0" y="104" font-size="12" fill="#C3CBEE">Poliçe, müşteri ve süreç takibi</text>
+    <text x="0" y="124" font-size="11" fill="#8C86C9">Kişisel proje</text>
+    <text x="0" y="152" font-size="11" fill="#7FF6FF">C# · ASP.NET Core MVC</text>
+    <g transform="translate(398 70)" fill="none" stroke="#FF4FD8" stroke-width="1.8" filter="url(#glow)">
+      <path d="M-9 0 V-8 a9 9 0 0 1 18 0 V0"/><rect x="-13" y="0" width="26" height="20" rx="2"/>
+      <circle cx="0" cy="9" r="2.4" fill="#FF4FD8" stroke="none"/>
+    </g>
+    <text x="398" y="112" font-size="9" fill="#FF4FD8" text-anchor="middle" letter-spacing="2">PRIVATE</text>
+  </g>
+</svg>

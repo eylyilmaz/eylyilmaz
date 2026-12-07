@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="Breach protocol: Node.js, Express, Git, GitHub Actions, C#, ASP.NET Core, MySQL">
+  <defs>
+    <linearGradient id="lucy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FF6FF"/><stop offset=".5" stop-color="#B79CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".03"/></pattern>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .mono,text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+    .code{font-size:17px;text-anchor:middle;font-weight:700}
+    .sm{font-size:14px}
+    @keyframes on{to{opacity:1}}
+    @keyframes off{to{opacity:0}}
+    .drain{transform-box:fill-box;transform-origin:left;animation:drain 5.9s linear forwards}
+    @keyframes drain{to{transform:scaleX(.18)}}
+    .blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+    .glitch{animation:gl 4s steps(1) infinite}@keyframes gl{0%,100%{transform:none}92%{transform:translate(4px,0)}94%{transform:translate(-3px,1px)}96%{transform:none}}
+.v0{opacity:0;animation:on .01s linear 0.3s forwards, off .01s linear 1s forwards}
+.v1{opacity:0;animation:on .01s linear 1s forwards, off .01s linear 1.75s forwards}
+.v2{opacity:0;animation:on .01s linear 1.75s forwards, off .01s linear 2.5s forwards}
+.v3{opacity:0;animation:on .01s linear 2.5s forwards, off .01s linear 3.25s forwards}
+.v4{opacity:0;animation:on .01s linear 3.25s forwards, off .01s linear 4s forwards}
+.v5{opacity:0;animation:on .01s linear 4s forwards, off .01s linear 4.75s forwards}
+.v6{opacity:0;animation:on .01s linear 4.75s forwards, off .01s linear 5.5s forwards}
+.v7{opacity:0;animation:on .01s linear 0.75s forwards, off .01s linear 1s forwards}
+.h8{animation:off .01s linear 1s forwards}
+.v9{opacity:0;animation:on .01s linear 1s forwards}
+.v10{opacity:0;animation:on .01s linear 3.75s forwards, off .01s linear 4s forwards}
+.h11{animation:off .01s linear 4s forwards}
+.v12{opacity:0;animation:on .01s linear 4s forwards}
+.v13{opacity:0;animation:on .01s linear 3s forwards, off .01s linear 3.25s forwards}
+.h14{animation:off .01s linear 3.25s forwards}
+.v15{opacity:0;animation:on .01s linear 3.25s forwards}
+.v16{opacity:0;animation:on .01s linear 1.5s forwards, off .01s linear 1.75s forwards}
+.h17{animation:off .01s linear 1.75s forwards}
+.v18{opacity:0;animation:on .01s linear 1.75s forwards}
+.v19{opacity:0;animation:on .01s linear 2.25s forwards, off .01s linear 2.5s forwards}
+.h20{animation:off .01s linear 2.5s forwards}
+.v21{opacity:0;animation:on .01s linear 2.5s forwards}
+.v22{opacity:0;animation:on .01s linear 4.5s forwards, off .01s linear 4.75s forwards}
+.h23{animation:off .01s linear 4.75s forwards}
+.v24{opacity:0;animation:on .01s linear 4.75s forwards}
+.v25{opacity:0;animation:on .01s linear 5.25s forwards, off .01s linear 5.5s forwards}
+.h26{animation:off .01s linear 5.5s forwards}
+.v27{opacity:0;animation:on .01s linear 5.5s forwards}
+.v28{opacity:0;animation:on .01s linear 1s forwards}
+.v29{opacity:0;animation:on .01s linear 1.75s forwards}
+.v30{opacity:0;animation:on .01s linear 2.5s forwards}
+.v31{opacity:0;animation:on .01s linear 3.25s forwards}
+.v32{opacity:0;animation:on .01s linear 4s forwards}
+.v33{opacity:0;animation:on .01s linear 4.75s forwards}
+.v34{opacity:0;animation:on .01s linear 5.5s forwards}
+.h35{animation:off .01s linear 2.5s forwards}
+.v36{opacity:0;animation:on .01s linear 2.5s forwards}
+.h37{animation:off .01s linear 2.5s forwards}
+.v38{opacity:0;animation:on .01s linear 2.5s forwards}
+.h39{animation:off .01s linear 3.25s forwards}
+.v40{opacity:0;animation:on .01s linear 3.25s forwards}
+.h41{animation:off .01s linear 3.25s forwards}
+.v42{opacity:0;animation:on .01s linear 3.25s forwards}
+.h43{animation:off .01s linear 4s forwards}
+.v44{opacity:0;animation:on .01s linear 4s forwards}
+.h45{animation:off .01s linear 4s forwards}
+.v46{opacity:0;animation:on .01s linear 4s forwards}
+.h47{animation:off .01s linear 5.5s forwards}
+.v48{opacity:0;animation:on .01s linear 5.5s forwards}
+.h49{animation:off .01s linear 5.5s forwards}
+.v50{opacity:0;animation:on .01s linear 5.5s forwards}
+.v51{opacity:0;animation:on .01s linear 5.9s forwards}
+.h52{animation:off .01s linear 5.9s forwards}
+  </style>
+
+  <rect x="10" y="10" width="980" height="450" fill="#07060F"/>
+  <rect x="10" y="10" width="980" height="450" fill="url(#scan)"/>
+
+  <!-- üst: süre çubuğu -->
+  <text x="34" y="42" font-size="11" fill="#FCEE0A" letter-spacing="3">BREACH TIME REMAINING</text>
+  <rect x="34" y="52" width="440" height="6" fill="#1A1440"/>
+  <rect class="drain" x="34" y="52" width="440" height="6" fill="#FCEE0A" filter="url(#glow)"/>
+  <text x="474" y="42" font-size="11" fill="#FCEE0A" style="text-anchor:end">5.90</text>
+
+  <!-- matris -->
+  <path d="M34 80 H474 M34 80 V124" stroke="#7FF6FF" stroke-opacity=".6" fill="none"/>
+  <text x="44" y="108" font-size="15" font-weight="700" fill="#7FF6FF" letter-spacing="3" class="glitch">CODE MATRIX</text>
+  <text x="474" y="108" font-size="10" fill="#8C86C9" style="text-anchor:end">netrunner: eylyilmaz</text>
+  <rect class="v0" x="48" y="150" width="370" height="36" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<rect class="v1" x="176" y="142" width="52" height="272" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<rect class="v2" x="48" y="282" width="370" height="36" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<rect class="v3" x="362" y="142" width="52" height="272" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<rect class="v4" x="48" y="194" width="370" height="36" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<rect class="v5" x="52" y="142" width="52" height="272" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<rect class="v6" x="48" y="326" width="370" height="36" fill="#7FF6FF" fill-opacity=".09" stroke="#7FF6FF" stroke-opacity=".35"/>
+<text x="78" y="174" class="code" fill="#C3CBEE">1C</text>
+<text x="140" y="174" class="code" fill="#C3CBEE">55</text>
+<rect class="v7" x="180" y="152" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h8" x="202" y="174" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">BD</text>
+<g class="v9"><rect x="180" y="152" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<text x="264" y="174" class="code" fill="#C3CBEE">7A</text>
+<text x="326" y="174" class="code" fill="#C3CBEE">E9</text>
+<text x="388" y="174" class="code" fill="#C3CBEE">55</text>
+<rect class="v10" x="56" y="196" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h11" x="78" y="218" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">55</text>
+<g class="v12"><rect x="56" y="196" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<text x="140" y="218" class="code" fill="#C3CBEE">E9</text>
+<text x="202" y="218" class="code" fill="#C3CBEE">1C</text>
+<text x="264" y="218" class="code" fill="#C3CBEE">BD</text>
+<text x="326" y="218" class="code" fill="#C3CBEE">1C</text>
+<rect class="v13" x="366" y="196" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h14" x="388" y="218" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">7A</text>
+<g class="v15"><rect x="366" y="196" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<text x="78" y="262" class="code" fill="#C3CBEE">7A</text>
+<text x="140" y="262" class="code" fill="#C3CBEE">BD</text>
+<text x="202" y="262" class="code" fill="#C3CBEE">55</text>
+<text x="264" y="262" class="code" fill="#C3CBEE">E9</text>
+<text x="326" y="262" class="code" fill="#C3CBEE">7A</text>
+<text x="388" y="262" class="code" fill="#C3CBEE">1C</text>
+<text x="78" y="306" class="code" fill="#C3CBEE">E9</text>
+<text x="140" y="306" class="code" fill="#C3CBEE">1C</text>
+<rect class="v16" x="180" y="284" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h17" x="202" y="306" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">E9</text>
+<g class="v18"><rect x="180" y="284" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<text x="264" y="306" class="code" fill="#C3CBEE">55</text>
+<text x="326" y="306" class="code" fill="#C3CBEE">BD</text>
+<rect class="v19" x="366" y="284" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h20" x="388" y="306" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">1C</text>
+<g class="v21"><rect x="366" y="284" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<rect class="v22" x="56" y="328" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h23" x="78" y="350" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">1C</text>
+<g class="v24"><rect x="56" y="328" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<text x="140" y="350" class="code" fill="#C3CBEE">7A</text>
+<text x="202" y="350" class="code" fill="#C3CBEE">BD</text>
+<rect class="v25" x="242" y="328" width="44" height="32" fill="none" stroke="#FCEE0A" stroke-width="1.6"/>
+<text class="h26" x="264" y="350" fill="#EAF6FF" font-weight="700" style="font-size:17px;text-anchor:middle">BD</text>
+<g class="v27"><rect x="242" y="328" width="44" height="32" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/></g>
+<text x="326" y="350" class="code" fill="#C3CBEE">55</text>
+<text x="388" y="350" class="code" fill="#C3CBEE">E9</text>
+<text x="78" y="394" class="code" fill="#C3CBEE">BD</text>
+<text x="140" y="394" class="code" fill="#C3CBEE">55</text>
+<text x="202" y="394" class="code" fill="#C3CBEE">7A</text>
+<text x="264" y="394" class="code" fill="#C3CBEE">1C</text>
+<text x="326" y="394" class="code" fill="#C3CBEE">E9</text>
+<text x="388" y="394" class="code" fill="#C3CBEE">7A</text>
+
+  <path d="M34 424 H474" stroke="#7FF6FF" stroke-opacity=".3"/>
+
+  <!-- sağ: buffer + sequence -->
+  <text x="540" y="76" font-size="11" fill="#FCEE0A" letter-spacing="3">BUFFER</text>
+  <rect x="560" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v28"><rect x="560" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="582" y="109" class="code" fill="#FCEE0A">BD</text></g>
+<rect x="614" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v29"><rect x="614" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="636" y="109" class="code" fill="#FCEE0A">E9</text></g>
+<rect x="668" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v30"><rect x="668" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="690" y="109" class="code" fill="#FCEE0A">1C</text></g>
+<rect x="722" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v31"><rect x="722" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="744" y="109" class="code" fill="#FCEE0A">7A</text></g>
+<rect x="776" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v32"><rect x="776" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="798" y="109" class="code" fill="#FCEE0A">55</text></g>
+<rect x="830" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v33"><rect x="830" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="852" y="109" class="code" fill="#FCEE0A">1C</text></g>
+<rect x="884" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>
+<g class="v34"><rect x="884" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="906" y="109" class="code" fill="#FCEE0A">BD</text></g>
+
+  <path d="M540 138 H972" stroke="#FF4FD8" stroke-opacity=".6"/>
+  <text x="540" y="160" font-size="11" fill="#FF4FD8" letter-spacing="3">SEQUENCE REQUIRED TO UPLOAD</text>
+  <text x="972" y="160" font-size="10" fill="#8C86C9" style="text-anchor:end">cyberware.daemons</text>
+  <g class="h35"><text x="560" y="186" class="code sm" fill="#8C86C9">BD</text><text x="602" y="186" class="code sm" fill="#8C86C9">E9</text><text x="644" y="186" class="code sm" fill="#8C86C9">1C</text></g>
+<g class="v36"><text x="560" y="186" class="code sm" fill="#7FF6FF">BD</text><text x="602" y="186" class="code sm" fill="#7FF6FF">E9</text><text x="644" y="186" class="code sm" fill="#7FF6FF">1C</text></g>
+<text x="700" y="180" font-size="14" font-weight="700" fill="#EAF6FF">NODE.JS · EXPRESS</text><text x="700" y="198" font-size="10" fill="#8C86C9">runtime + web api</text>
+<text class="h37" x="972" y="186" font-size="10" fill="#8C86C9" style="text-anchor:end" letter-spacing="1">PENDING</text><g class="v38"><text x="972" y="186" font-size="10" font-weight="700" fill="#A6FF3B" style="text-anchor:end" letter-spacing="1">INSTALLED ✓</text></g>
+<path d="M540 208 H972" stroke="#2A1F55"/>
+<g class="h39"><text x="560" y="242" class="code sm" fill="#8C86C9">E9</text><text x="602" y="242" class="code sm" fill="#8C86C9">1C</text><text x="644" y="242" class="code sm" fill="#8C86C9">7A</text></g>
+<g class="v40"><text x="560" y="242" class="code sm" fill="#FCEE0A">E9</text><text x="602" y="242" class="code sm" fill="#FCEE0A">1C</text><text x="644" y="242" class="code sm" fill="#FCEE0A">7A</text></g>
+<text x="700" y="236" font-size="14" font-weight="700" fill="#EAF6FF">GIT · GITHUB ACTIONS</text><text x="700" y="254" font-size="10" fill="#8C86C9">versiyon + otomasyon</text>
+<text class="h41" x="972" y="242" font-size="10" fill="#8C86C9" style="text-anchor:end" letter-spacing="1">PENDING</text><g class="v42"><text x="972" y="242" font-size="10" font-weight="700" fill="#A6FF3B" style="text-anchor:end" letter-spacing="1">INSTALLED ✓</text></g>
+<path d="M540 264 H972" stroke="#2A1F55"/>
+<g class="h43"><text x="560" y="298" class="code sm" fill="#8C86C9">1C</text><text x="602" y="298" class="code sm" fill="#8C86C9">7A</text><text x="644" y="298" class="code sm" fill="#8C86C9">55</text></g>
+<g class="v44"><text x="560" y="298" class="code sm" fill="#B79CFF">1C</text><text x="602" y="298" class="code sm" fill="#B79CFF">7A</text><text x="644" y="298" class="code sm" fill="#B79CFF">55</text></g>
+<text x="700" y="292" font-size="14" font-weight="700" fill="#EAF6FF">C# · ASP.NET CORE</text><text x="700" y="310" font-size="10" fill="#8C86C9">dil + web framework</text>
+<text class="h45" x="972" y="298" font-size="10" fill="#8C86C9" style="text-anchor:end" letter-spacing="1">PENDING</text><g class="v46"><text x="972" y="298" font-size="10" font-weight="700" fill="#A6FF3B" style="text-anchor:end" letter-spacing="1">INSTALLED ✓</text></g>
+<path d="M540 320 H972" stroke="#2A1F55"/>
+<g class="h47"><text x="560" y="354" class="code sm" fill="#8C86C9">55</text><text x="602" y="354" class="code sm" fill="#8C86C9">1C</text><text x="644" y="354" class="code sm" fill="#8C86C9">BD</text></g>
+<g class="v48"><text x="560" y="354" class="code sm" fill="#FF4FD8">55</text><text x="602" y="354" class="code sm" fill="#FF4FD8">1C</text><text x="644" y="354" class="code sm" fill="#FF4FD8">BD</text></g>
+<text x="700" y="348" font-size="14" font-weight="700" fill="#EAF6FF">MYSQL</text><text x="700" y="366" font-size="10" fill="#8C86C9">ilişkisel veritabanı</text>
+<text class="h49" x="972" y="354" font-size="10" fill="#8C86C9" style="text-anchor:end" letter-spacing="1">PENDING</text><g class="v50"><text x="972" y="354" font-size="10" font-weight="700" fill="#A6FF3B" style="text-anchor:end" letter-spacing="1">INSTALLED ✓</text></g>
+<path d="M540 376 H972" stroke="#2A1F55"/>
+
+  <g class="v51">
+    <rect x="540" y="414" width="432" height="30" fill="#FCEE0A"/>
+    <text x="756" y="434" font-size="12" font-weight="700" fill="#07060F" style="text-anchor:middle" letter-spacing="2">BREACH SUCCESSFUL · 4/4 DAEMONS UPLOADED</text>
+  </g>
+  <g class="h52"><text x="540" y="434" font-size="12" fill="#8C86C9">&gt; uploading daemons</text><rect x="712" y="423" width="8" height="14" fill="#7FF6FF" class="blink"/></g>
+
+  <!-- köşe HUD işaretleri -->
+  <g stroke-width="2" fill="none">
+    <path d="M10 34 V10 H34" stroke="#7FF6FF"/><path d="M966 10 H990 V34" stroke="#FCEE0A"/>
+    <path d="M10 436 V460 H34" stroke="#FF4FD8"/><path d="M966 460 H990 V436" stroke="#7FF6FF"/>
+  </g>
+</svg>

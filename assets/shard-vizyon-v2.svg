@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" width="320" height="440" role="img" aria-label="Vizyon v2 — Kullanıcı girişli film &amp; dizi takip uygulaması">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FF6FF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120E30"/><stop offset="1" stop-color="#07061A"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="shape"><path d="M24 4 H262 L316 58 V392 L296 412 H24 L4 392 V24z"/></clipPath>
+    <pattern id="circuit" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 20 H14 L20 14 V0 M40 28 H28 L22 34 V40" fill="none" stroke="#7FF6FF" stroke-opacity=".07"/>
+      <circle cx="14" cy="20" r="1.5" fill="#7FF6FF" fill-opacity=".12"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+    .sheen{animation:sh 5s ease-in-out infinite}@keyframes sh{0%{transform:translate(-260px,0) skewX(-20deg)}60%,100%{transform:translate(380px,0) skewX(-20deg)}}
+    .live{animation:lv 1.6s ease-in-out infinite}@keyframes lv{50%{opacity:.3}}
+    .rgb1{animation:rgb 4.5s steps(1) infinite}.rgb2{animation:rgb 4.5s steps(1) infinite .06s}
+    @keyframes rgb{0%,88%,100%{opacity:0;transform:none}90%{opacity:.8;transform:translateX(-3px)}93%{opacity:.6;transform:translateX(3px)}}
+  </style>
+  <path d="M24 4 H262 L316 58 V392 L296 412 H24 L4 392 V24z" fill="url(#body)"/>
+  <g clip-path="url(#shape)">
+    <rect width="320" height="440" fill="url(#circuit)"/>
+    <rect class="sheen" x="0" y="0" width="90" height="440" fill="url(#sheen)"/>
+    <rect x="4" y="4" width="312" height="4" fill="url(#edge)"/>
+  </g>
+  <path d="M24 4 H262 L316 58 V392 L296 412 H24 L4 392 V24z" fill="none" stroke="url(#edge)" stroke-width="1.8" filter="url(#glow)"/>
+  <rect x="40" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="60" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".95"/><rect x="80" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="100" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="120" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".95"/><rect x="140" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="160" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="180" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".95"/><rect x="200" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="220" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/><rect x="240" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".95"/><rect x="260" y="414" width="12" height="20" rx="1.5" fill="#FCEE0A" fill-opacity=".6"/>
+
+  <text x="30" y="36" font-size="10" fill="#7FF6FF" letter-spacing="3">DATA SHARD</text>
+  <text x="30" y="52" font-size="10" fill="#FCEE0A" letter-spacing="2">★ FEATURED</text>
+  <text x="290" y="112" font-size="72" font-weight="700" fill="none" stroke="url(#edge)" stroke-width="1.4" text-anchor="end" opacity=".85">01</text>
+
+  <text x="30" y="158" font-size="27" font-weight="700" fill="#7FF6FF" class="rgb1">Vizyon v2</text>
+  <text x="30" y="158" font-size="27" font-weight="700" fill="#FF4FD8" class="rgb2">Vizyon v2</text>
+  <text x="30" y="158" font-size="27" font-weight="700" fill="#EAF6FF" filter="url(#glow)">Vizyon v2</text>
+  <text x="30" y="186" font-size="12" fill="#C3CBEE">Kullanıcı girişli film &amp;</text>
+  <text x="30" y="204" font-size="12" fill="#C3CBEE">dizi takip uygulaması</text>
+
+  <path d="M30 228 H290" stroke="url(#edge)" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <text x="30" y="246" font-size="10" fill="#8C86C9" letter-spacing="2">&gt; PAYLOAD</text>
+  <text x="30" y="266" font-size="12" fill="#C3CBEE"><tspan fill="#7FF6FF">▸</tspan> Node.js · Express</text>
+    <text x="30" y="288" font-size="12" fill="#C3CBEE"><tspan fill="#FF4FD8">▸</tspan> MySQL · TiDB Cloud</text>
+    <text x="30" y="310" font-size="12" fill="#C3CBEE"><tspan fill="#7FF6FF">▸</tspan> kayıt / giriş · listeler</text>
+    <text x="30" y="332" font-size="12" fill="#C3CBEE"><tspan fill="#FF4FD8">▸</tspan> bölüm takibi · öneriler</text>
+
+  <circle cx="36" cy="372" r="4" fill="#A6FF3B" class="live" filter="url(#glow)"/>
+  <text x="46" y="376" font-size="11" fill="#A6FF3B" letter-spacing="2">LIVE</text>
+  <text x="290" y="376" font-size="11" font-weight="700" fill="#FCEE0A" text-anchor="end" letter-spacing="2">▶ JACK IN</text>
+  <text x="30" y="398" font-size="9" fill="#8C86C9">vizyon-v2.onrender.com</text>
+</svg>
