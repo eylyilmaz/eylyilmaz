@@ -2,10 +2,10 @@
 const fs = require('fs');
 const path = require('path');
 const titles = [
-  { file: 'title-cyberware.svg', n: '0x01', t: 'CYBERWARE', sub: 'yüklü yetenekler · breach protocol', a: '#7FF6FF', b: '#FF4FD8' },
-  { file: 'title-netrun.svg', n: '0x02', t: 'NETRUN', sub: 'backend nasıl çalışır', a: '#B79CFF', b: '#7FF6FF' },
-  { file: 'title-shards.svg', n: '0x03', t: 'DATA SHARDS', sub: 'projeler · shard’a tıkla, bağlan', a: '#FF4FD8', b: '#7FF6FF' },
-  { file: 'title-trace.svg', n: '0x04', t: 'TRACE', sub: 'katkı aktivitesi', a: '#FCEE0A', b: '#A6FF3B' },
+  { file: 'title-shards.svg', n: '0x01', t: 'DATA SHARDS', sub: 'projelerim · karta tıkla, aç', a: '#FF4FD8', b: '#7FF6FF' },
+  { file: 'title-cyberware.svg', n: '0x02', t: 'CYBERWARE', sub: 'yeteneklerim', a: '#7FF6FF', b: '#FF4FD8' },
+  { file: 'title-trace.svg', n: '0x03', t: 'TRACE', sub: 'katkı aktivitem', a: '#FCEE0A', b: '#A6FF3B' },
+  { file: 'title-netrun.svg', n: '0x04', t: 'NETRUN', sub: 'backend nasıl çalışır', a: '#B79CFF', b: '#7FF6FF' },
 ];
 for (const x of titles) {
   const w = x.t.length * 25 + 8; // 40px mono genişliği yaklaşık
@@ -20,10 +20,10 @@ for (const x of titles) {
   </defs>
   <style>
     text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
-    .s1{animation:s1 5s steps(1) infinite}@keyframes s1{0%,90%,100%{transform:none}91%{transform:translateX(7px)}93%{transform:translateX(-4px)}95%{transform:none}}
-    .s2{animation:s2 5s steps(1) infinite}@keyframes s2{0%,90%,100%{transform:none}91%{transform:translateX(-6px)}93%{transform:translateX(5px)}95%{transform:none}}
-    .ca{animation:ca 5s steps(1) infinite}@keyframes ca{0%,90%,96%,100%{opacity:0}91%,95%{opacity:.7}}
-    .tick{animation:tk 2s linear infinite}@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-20px)}}
+    .s1{animation:s1 12s steps(1) infinite}@keyframes s1{0%,90%,100%{transform:none}91%{transform:translateX(7px)}93%{transform:translateX(-4px)}95%{transform:none}}
+    .s2{animation:s2 12s steps(1) infinite}@keyframes s2{0%,90%,100%{transform:none}91%{transform:translateX(-6px)}93%{transform:translateX(5px)}95%{transform:none}}
+    .ca{animation:ca 12s steps(1) infinite}@keyframes ca{0%,90%,96%,100%{opacity:0}91%,95%{opacity:.7}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
   <text x="20" y="34" font-size="12" font-weight="700" fill="#FCEE0A" letter-spacing="2">${x.n}</text>
   <path d="M20 42 H74 M20 46 H52" stroke="#FCEE0A" stroke-opacity=".6"/>
@@ -33,9 +33,9 @@ for (const x of titles) {
     <g clip-path="url(#top)"><text x="96" y="56" fill="url(#g)" class="s1" filter="url(#glow)">${x.t}</text></g>
     <g clip-path="url(#bot)"><text x="96" y="56" fill="url(#g)" class="s2" filter="url(#glow)">${x.t}</text></g>
   </g>
-  <text x="${lineStart}" y="40" font-size="11" fill="#8C86C9" letter-spacing="1">// ${x.sub}</text>
+  <text x="${lineStart}" y="41" font-size="19" font-weight="700" fill="#EAF6FF">${x.sub}</text>
   <rect x="${lineStart}" y="50" width="${976 - lineStart}" height="1.5" fill="url(#ln)"/>
-  <svg x="${lineStart}" y="54" width="${976 - lineStart}" height="10"><g class="tick" fill="${x.a}" fill-opacity=".5">${Array.from({ length: 50 }, (_, i) => `<rect x="${i * 20}" y="0" width="${i % 5 ? 1 : 2}" height="${i % 5 ? 4 : 8}"/>`).join('')}</g></svg>
+  <svg x="${lineStart}" y="54" width="${976 - lineStart}" height="10"><g fill="${x.a}" fill-opacity=".5">${Array.from({ length: 50 }, (_, i) => `<rect x="${i * 20}" y="0" width="${i % 5 ? 1 : 2}" height="${i % 5 ? 4 : 8}"/>`).join('')}</g></svg>
   <rect x="970" y="44" width="6" height="14" fill="${x.b}"/>
 </svg>
 `;

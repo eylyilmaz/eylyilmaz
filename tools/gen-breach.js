@@ -15,14 +15,14 @@ const M = [
 const picks = [[0, 2], [3, 2], [3, 5], [1, 5], [1, 0], [4, 0], [4, 3]];
 // her adımda aktif bant: [tip, index]
 const bands = [['r', 0], ['c', 2], ['r', 3], ['c', 5], ['r', 1], ['c', 0], ['r', 4]];
-const T0 = 1.0, DT = 0.75;               // ilk seçim zamanı, adım aralığı
+const T0 = 0.6, DT = 0.4;                // ilk seçim zamanı, adım aralığı
 const t = i => +(T0 + DT * i).toFixed(2); // i. seçim anı
 
 const daemons = [
-  { seq: ['BD', 'E9', '1C'], name: 'NODE.JS · EXPRESS', sub: 'runtime + web api', done: 2, col: '#7FF6FF' },
-  { seq: ['E9', '1C', '7A'], name: 'GIT · GITHUB ACTIONS', sub: 'versiyon + otomasyon', done: 3, col: '#FCEE0A' },
-  { seq: ['1C', '7A', '55'], name: 'C# · ASP.NET CORE', sub: 'dil + web framework', done: 4, col: '#B79CFF' },
-  { seq: ['55', '1C', 'BD'], name: 'MYSQL', sub: 'ilişkisel veritabanı', done: 6, col: '#FF4FD8' },
+  { seq: ['BD', 'E9', '1C'], name: 'Node.js · Express', sub: 'sunucu ve web API', done: 2, col: '#7FF6FF' },
+  { seq: ['E9', '1C', '7A'], name: 'Git · GitHub Actions', sub: 'versiyon ve otomasyon', done: 3, col: '#FCEE0A' },
+  { seq: ['1C', '7A', '55'], name: 'C# · ASP.NET Core', sub: 'dil ve web framework', done: 4, col: '#B79CFF' },
+  { seq: ['55', '1C', 'BD'], name: 'MySQL', sub: 'ilişkisel veritabanı', done: 6, col: '#FF4FD8' },
 ];
 
 const GX = 78, GY = 168, SX = 62, SY = 44; // matris hücre merkezleri
@@ -68,30 +68,27 @@ for (let r = 0; r < 6; r++) for (let c = 0; c < 6; c++) {
 // --- buffer
 let buf = '';
 picks.forEach(([r, c], i) => {
-  const x = 560 + i * 54;
-  buf += `<rect x="${x}" y="88" width="44" height="30" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>\n`;
-  buf += `<g class="${vis(t(i))}"><rect x="${x}" y="88" width="44" height="30" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="${x + 22}" y="109" class="code" fill="#FCEE0A">${M[r][c]}</text></g>\n`;
+  const x = 640 + i * 48;
+  buf += `<rect x="${x}" y="30" width="40" height="26" fill="none" stroke="#3A3170" stroke-dasharray="3 3"/>\n`;
+  buf += `<g class="${vis(t(i))}"><rect x="${x}" y="30" width="40" height="26" fill="#FCEE0A" fill-opacity=".12" stroke="#FCEE0A"/><text x="${x + 20}" y="48" class="code sm" fill="#FCEE0A">${M[r][c]}</text></g>\n`;
 });
-// --- daemon listesi
+// --- yetenek listesi: adlar baştan görünür, kodlar ve INSTALLED sırayla yanar
 let dm = '';
 daemons.forEach((d, i) => {
-  const y = 186 + i * 56;
+  const y = 106 + i * 60;
   const at = t(d.done);
-  dm += `<g class="${hide(at)}">`;
-  d.seq.forEach((s, j) => { dm += `<text x="${560 + j * 42}" y="${y}" class="code sm" fill="#8C86C9">${s}</text>`; });
-  dm += `</g>\n<g class="${vis(at)}">`;
-  d.seq.forEach((s, j) => { dm += `<text x="${560 + j * 42}" y="${y}" class="code sm" fill="${d.col}">${s}</text>`; });
-  dm += `</g>\n`;
-  dm += `<text x="700" y="${y - 6}" font-size="14" font-weight="700" fill="#EAF6FF">${d.name}</text>`;
-  dm += `<text x="700" y="${y + 12}" font-size="10" fill="#8C86C9">${d.sub}</text>\n`;
-  dm += `<text class="${hide(at)}" x="972" y="${y}" font-size="10" fill="#8C86C9" style="text-anchor:end" letter-spacing="1">PENDING</text>`;
-  dm += `<g class="${vis(at)}"><text x="972" y="${y}" font-size="10" font-weight="700" fill="#A6FF3B" style="text-anchor:end" letter-spacing="1">INSTALLED ✓</text></g>\n`;
-  dm += `<path d="M540 ${y + 22} H972" stroke="#2A1F55"/>\n`;
+  const seq = col => d.seq.map((s, j) => `<text x="${868 + j * 40}" y="${y - 3}" class="code sm" fill="${col}">${s}</text>`).join('');
+  dm += `<rect x="400" y="${y - 22}" width="4" height="44" fill="${d.col}"/>`;
+  dm += `<text x="420" y="${y}" font-size="18" font-weight="700" fill="#EAF6FF">${d.name}</text>`;
+  dm += `<text x="420" y="${y + 19}" font-size="12" fill="#C3CBEE">${d.sub}</text>\n`;
+  dm += `<g class="${hide(at)}">${seq('#8C86C9')}<text x="964" y="${y + 20}" font-size="11" fill="#8C86C9" style="text-anchor:end" letter-spacing="1">LOADING</text></g>\n`;
+  dm += `<g class="${vis(at)}">${seq(d.col)}<text x="964" y="${y + 20}" font-size="11" font-weight="700" fill="#A6FF3B" style="text-anchor:end" letter-spacing="1">INSTALLED ✓</text></g>\n`;
+  if (i < 3) dm += `<path d="M400 ${y + 33} H966" stroke="#2A1F55"/>\n`;
 });
 const finish = t(6) + 0.4;
 const finOn = vis(finish), finOff = hide(finish); // css üretilmeden önce
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="Breach protocol: Node.js, Express, Git, GitHub Actions, C#, ASP.NET Core, MySQL">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 374" width="1000" height="374" role="img" aria-label="Breach protocol: Node.js, Express, Git, GitHub Actions, C#, ASP.NET Core, MySQL">
   <defs>
     <linearGradient id="lucy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FF6FF"/><stop offset=".5" stop-color="#B79CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".03"/></pattern>
@@ -107,11 +104,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" widt
     @keyframes drain{to{transform:scaleX(.18)}}
     .blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
     .glitch{animation:gl 4s steps(1) infinite}@keyframes gl{0%,100%{transform:none}92%{transform:translate(4px,0)}94%{transform:translate(-3px,1px)}96%{transform:none}}
-${css}  </style>
+${css}    @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}}
+  </style>
 
-  <rect x="10" y="10" width="980" height="450" fill="#07060F"/>
-  <rect x="10" y="10" width="980" height="450" fill="url(#scan)"/>
+  <rect x="10" y="10" width="980" height="354" fill="#07060F"/>
+  <rect x="10" y="10" width="980" height="354" fill="url(#scan)"/>
 
+  <g transform="translate(8 14) scale(.74)">
   <!-- üst: süre çubuğu -->
   <text x="34" y="42" font-size="11" fill="#FCEE0A" letter-spacing="3">BREACH TIME REMAINING</text>
   <rect x="34" y="52" width="440" height="6" fill="#1A1440"/>
@@ -121,27 +120,26 @@ ${css}  </style>
   <!-- matris -->
   <path d="M34 80 H474 M34 80 V124" stroke="#7FF6FF" stroke-opacity=".6" fill="none"/>
   <text x="44" y="108" font-size="15" font-weight="700" fill="#7FF6FF" letter-spacing="3" class="glitch">CODE MATRIX</text>
-  <text x="474" y="108" font-size="10" fill="#8C86C9" style="text-anchor:end">netrunner: eylyilmaz</text>
+  <text x="474" y="108" font-size="13" fill="#8C86C9" style="text-anchor:end">netrunner: eylyilmaz</text>
   ${g}
   <path d="M34 424 H474" stroke="#7FF6FF" stroke-opacity=".3"/>
+  </g>
 
   <!-- sağ: buffer + sequence -->
-  <text x="540" y="76" font-size="11" fill="#FCEE0A" letter-spacing="3">BUFFER</text>
+  <text x="400" y="48" font-size="12" fill="#FCEE0A" letter-spacing="3">BUFFER</text>
   ${buf}
-  <path d="M540 138 H972" stroke="#FF4FD8" stroke-opacity=".6"/>
-  <text x="540" y="160" font-size="11" fill="#FF4FD8" letter-spacing="3">SEQUENCE REQUIRED TO UPLOAD</text>
-  <text x="972" y="160" font-size="10" fill="#8C86C9" style="text-anchor:end">cyberware.daemons</text>
+  <path d="M400 70 H972" stroke="#FF4FD8" stroke-opacity=".6"/>
   ${dm}
   <g class="${finOn}">
-    <rect x="540" y="414" width="432" height="30" fill="#FCEE0A"/>
-    <text x="756" y="434" font-size="12" font-weight="700" fill="#07060F" style="text-anchor:middle" letter-spacing="2">BREACH SUCCESSFUL · 4/4 DAEMONS UPLOADED</text>
+    <rect x="400" y="324" width="566" height="26" fill="#FCEE0A"/>
+    <text x="683" y="342" font-size="12" font-weight="700" fill="#07060F" style="text-anchor:middle" letter-spacing="2">BREACH SUCCESSFUL · 4/4 YETENEK YÜKLENDİ</text>
   </g>
-  <g class="${finOff}"><text x="540" y="434" font-size="12" fill="#8C86C9">&gt; uploading daemons</text><rect x="712" y="423" width="8" height="14" fill="#7FF6FF" class="blink"/></g>
+  <g class="${finOff}"><text x="400" y="342" font-size="12" fill="#8C86C9">&gt; yetenekler yükleniyor</text><rect x="572" y="331" width="8" height="14" fill="#7FF6FF" class="blink"/></g>
 
   <!-- köşe HUD işaretleri -->
   <g stroke-width="2" fill="none">
     <path d="M10 34 V10 H34" stroke="#7FF6FF"/><path d="M966 10 H990 V34" stroke="#FCEE0A"/>
-    <path d="M10 436 V460 H34" stroke="#FF4FD8"/><path d="M966 460 H990 V436" stroke="#7FF6FF"/>
+    <path d="M10 340 V364 H34" stroke="#FF4FD8"/><path d="M966 364 H990 V340" stroke="#7FF6FF"/>
   </g>
 </svg>
 `;
