@@ -132,9 +132,9 @@ ${css}    @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!impor
   ${dm}
   <g class="${finOn}">
     <rect x="400" y="324" width="566" height="26" fill="#FCEE0A"/>
-    <text x="683" y="342" font-size="12" font-weight="700" fill="#07060F" style="text-anchor:middle" letter-spacing="2">BREACH SUCCESSFUL · 4/4 YETENEK YÜKLENDİ</text>
+    <text x="683" y="342" font-size="12" font-weight="700" fill="#07060F" style="text-anchor:middle" letter-spacing="2">BREACH SUCCESSFUL · 4/4 SKILLS INSTALLED</text>
   </g>
-  <g class="${finOff}"><text x="400" y="342" font-size="12" fill="#8C86C9">&gt; yetenekler yükleniyor</text><rect x="572" y="331" width="8" height="14" fill="#7FF6FF" class="blink"/></g>
+  <g class="${finOff}"><text x="400" y="342" font-size="12" fill="#8C86C9">&gt; loading skills</text><rect x="522" y="331" width="8" height="14" fill="#7FF6FF" class="blink"/></g>
 
   <!-- köşe HUD işaretleri -->
   <g stroke-width="2" fill="none">

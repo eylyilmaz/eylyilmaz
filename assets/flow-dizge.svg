@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 242" width="1000" height="242" role="img" aria-label="Dizge — kayıt, takip ve tahsilat için esnek bir çalışma alanı; yayında">
+  <defs>
+    <linearGradient id="cable" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="242"><stop offset="0" stop-color="#07061A"/><stop offset=".35" stop-color="#7FF6FF"/><stop offset="1" stop-color="#B79CFF"/></linearGradient>
+    <linearGradient id="lucy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".35" stop-color="#7FF6FF"/><stop offset=".7" stop-color="#B79CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+    .tw{animation:tw 3.6s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2}50%{opacity:.9}}
+    .live{animation:lv 1.6s ease-in-out infinite}@keyframes lv{50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1000" height="242" fill="#07061A"/>
+  <g fill="#EAF6FF"><circle class="tw" cx="729" cy="212" r="0.7" style="animation-delay:-1.1s"/><circle class="tw" cx="561" cy="123" r="1.0" style="animation-delay:-0.8s"/><circle class="tw" cx="909" cy="13" r="0.9" style="animation-delay:-1.4s"/><circle class="tw" cx="664" cy="224" r="1.0" style="animation-delay:-0.7s"/><circle class="tw" cx="406" cy="69" r="0.9" style="animation-delay:-1.7s"/><circle class="tw" cx="333" cy="129" r="1.1" style="animation-delay:-0.9s"/><circle class="tw" cx="906" cy="111" r="1.2" style="animation-delay:-2.5s"/><circle class="tw" cx="634" cy="125" r="1.0" style="animation-delay:-2.8s"/><circle class="tw" cx="940" cy="96" r="1.1" style="animation-delay:-1.0s"/><circle class="tw" cx="587" cy="85" r="0.9" style="animation-delay:-1.6s"/><circle class="tw" cx="795" cy="212" r="0.8" style="animation-delay:-3.3s"/></g>
+  <path d="M1 0 V242 M999 0 V242" stroke="#B79CFF" stroke-opacity=".28" stroke-width="1.6"/>
+  <rect x="43" y="0" width="2" height="242" fill="url(#cable)"/>
+  <g transform="translate(0 16)"><g fill="#FCEE0A" fill-opacity=".75"><rect x="23" y="54.25" width="5" height="2.5"/><rect x="60" y="54.25" width="5" height="2.5"/><rect x="23" y="61.25" width="5" height="2.5"/><rect x="60" y="61.25" width="5" height="2.5"/><rect x="23" y="68.25" width="5" height="2.5"/><rect x="60" y="68.25" width="5" height="2.5"/><rect x="23" y="75.25" width="5" height="2.5"/><rect x="60" y="75.25" width="5" height="2.5"/></g><path d="M29 51 H54 L59 56 V81 H29z" fill="#07061A" stroke="#7FF6FF" stroke-width="2" filter="url(#glow)"/><rect x="38" y="60" width="12" height="12" rx="1" fill="#7FF6FF" class="live"/><text x="92" y="30" font-size="15" fill="#7FF6FF" letter-spacing="2">featured project</text><text x="92" y="82" font-size="46" fill="url(#lucy)" font-weight="700" filter="url(#glow)">Dizge</text><text x="960" y="76" font-size="17" fill="#FCEE0A" text-anchor="end" font-weight="700">dizge.onrender.com ↗</text><text x="92" y="122" font-size="20" fill="#EAF6FF" >Kayıt, takip ve tahsilat için esnek bir çalışma alanı.</text><text x="92" y="152" font-size="18" fill="#C3CBEE" >C# ile yazdığım Sigorta Takip Sistemi’nin yeni sürümü.</text><text x="92" y="186" font-size="16" fill="#9A94D6" >Node.js · Express · MySQL · TiDB Cloud  /  staj ve kişisel proje</text></g>
+</svg>

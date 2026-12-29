@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 90" width="400" height="90" role="img" aria-label="portfolio">
+  <defs>
+    
+    <linearGradient id="lucy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".35" stop-color="#7FF6FF"/><stop offset=".7" stop-color="#B79CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+    .tw{animation:tw 3.6s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2}50%{opacity:.9}}
+    .live{animation:lv 1.6s ease-in-out infinite}@keyframes lv{50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="400" height="90" fill="#07061A"/>
+  <g fill="#EAF6FF"><circle class="tw" cx="355" cy="50" r="0.9" style="animation-delay:-2.5s"/><circle class="tw" cx="294" cy="30" r="1.1" style="animation-delay:-1.7s"/></g>
+  <path d="M1 0 V90 " stroke="#B79CFF" stroke-opacity=".28" stroke-width="1.6"/>
+  
+  <text x="200" y="52" font-size="22" fill="#7FF6FF" text-anchor="middle" font-weight="700">portfolio ↗</text>
+</svg>

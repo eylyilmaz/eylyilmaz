@@ -1,20 +1,14 @@
 <div align="center">
-
-<a href="https://eylyilmaz.github.io"><img src="./assets/boot.svg" alt="Eylül Yılmaz — Backend Developer. Anadolu Üniversitesi Biltek MYO, Arka-Yüz Yazılım Geliştirme 2. sınıf, Eskişehir." width="100%"/></a>
-<img src="./assets/title-shards.svg" alt="Data shards — projelerim" width="100%"/>
-<a href="https://vizyon-v2.onrender.com/"><img src="./assets/shard-vizyon-v2.svg" alt="Vizyon v2 — kullanıcı girişli film ve dizi takip uygulaması" width="32%"/></a>
-<a href="https://eylyilmaz.github.io/vizyon/"><img src="./assets/shard-vizyon.svg" alt="Vizyon — film ve dizi keşif uygulaması" width="32%"/></a>
-<a href="https://eylyilmaz.github.io"><img src="./assets/shard-portfolio.svg" alt="Portfolyo — kişisel web sitesi" width="32%"/></a>
-<img src="./assets/shards-locked.svg" alt="Dizge ve Sigorta Takip Sistemi (private), Sigorta Şirketi Sitesi (kısmen yayında)" width="100%"/>
-<sub>kaynak kod: <a href="https://github.com/eylyilmaz/vizyon-v2">vizyon-v2</a> · <a href="https://github.com/eylyilmaz/vizyon">vizyon</a> · <a href="https://github.com/eylyilmaz/eylyilmaz.github.io">eylyilmaz.github.io</a> — Render sunucusu ilk açılışta 30-60 sn uyanabilir</sub>
-<img src="./assets/title-cyberware.svg" alt="Cyberware — yeteneklerim" width="100%"/>
-<img src="./assets/breach.svg" alt="Yetenekler: Node.js, Express, Git, GitHub Actions, C#, ASP.NET Core, MySQL" width="100%"/>
-<img src="./assets/title-trace.svg" alt="Trace — katkı aktivitem" width="100%"/>
-<img src="./assets/trace.svg" alt="Katkı silüeti: her bina bir hafta, her pencere katkı yapılan bir gün" width="100%"/>
-<a href="https://github.com/eylyilmaz"><img src="./assets/btn-github.svg" alt="GitHub: eylyilmaz" width="24%"/></a>
-<a href="https://eylyilmaz.github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolyo: eylyilmaz.github.io" width="24%"/></a>
-<a href="https://www.linkedin.com/in/eyl%C3%BCl-y%C4%B1lmaz-799178452/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Eylül Yılmaz" width="24%"/></a>
-<a href="mailto:eyluuly@hotmail.com"><img src="./assets/btn-mail.svg" alt="E-posta: eyluuly@hotmail.com" width="24%"/></a>
-<img src="./assets/moon.svg" alt="To the moon, one commit at a time — end of line" width="100%"/>
-
+<a href="https://eylyilmaz.github.io"><img src="./assets/flow-ust.svg" alt="Eylül Yılmaz — Backend Developer. Anadolu Üniversitesi Biltek MYO, Arka-Yüz Yazılım Geliştirme 2. sınıf, Eskişehir." width="100%" align="top"/></a>
+<img src="./assets/flow-baslik-projeler.svg" alt="Projelerim" width="100%" align="top"/>
+<a href="https://dizge.onrender.com"><img src="./assets/flow-dizge.svg" alt="Dizge — kayıt, takip ve tahsilat için esnek bir çalışma alanı. Node.js, Express, MySQL, TiDB Cloud." width="100%" align="top"/></a>
+<a href="https://vizyon-v2.onrender.com/"><img src="./assets/flow-vizyon-v2.svg" alt="Vizyon v2 — kullanıcı girişli film ve dizi takip uygulaması" width="100%" align="top"/></a>
+<a href="https://eylyilmaz.github.io/vizyon/"><img src="./assets/flow-vizyon.svg" alt="Vizyon — film ve dizi keşif uygulaması" width="100%" align="top"/></a>
+<a href="https://eylyilmaz.github.io"><img src="./assets/flow-portfolyo.svg" alt="Portfolyo — kişisel web sitesi" width="100%" align="top"/></a>
+<img src="./assets/flow-cyberware.svg" alt="Yetenekler: Node.js, Express, C#, ASP.NET Core, MySQL, Git, GitHub Actions" width="100%" align="top"/>
+<img src="./assets/flow-baslik-katki.svg" alt="Katkı aktivitem" width="100%" align="top"/>
+<img src="./assets/trace.svg" alt="Katkılarım: her bina bir hafta, her pencere katkı yapılan bir gün" width="100%" align="top"/>
+<a href="https://eylyilmaz.github.io"><img src="./assets/flow-portfolyo-link.svg" alt="Portfolyo" width="33.33%" align="top"/></a><a href="https://www.linkedin.com/in/eyl%C3%BCl-y%C4%B1lmaz-799178452/"><img src="./assets/flow-linkedin.svg" alt="LinkedIn" width="33.33%" align="top"/></a><a href="mailto:eyluuly@hotmail.com"><img src="./assets/flow-mail.svg" alt="E-posta: eyluuly@hotmail.com" width="33.33%" align="top"/></a>
+<img src="./assets/flow-ay.svg" alt="To the moon, one commit at a time" width="100%" align="top"/>
+<sub>kaynak kod: <a href="https://github.com/eylyilmaz/vizyon-v2">vizyon-v2</a> · <a href="https://github.com/eylyilmaz/vizyon">vizyon</a> · <a href="https://github.com/eylyilmaz/eylyilmaz.github.io">eylyilmaz.github.io</a> — onrender.com siteleri ilk açılışta 30-60 sn uyanabilir</sub>
 </div>

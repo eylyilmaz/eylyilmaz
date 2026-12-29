@@ -62,7 +62,7 @@ function stats(weeks) {
 
 const C = { cyan: '#7FF6FF', lav: '#B79CFF', mag: '#FF4FD8', yel: '#FCEE0A', lime: '#A6FF3B', txt: '#EAF6FF', dim: '#8C86C9' };
 const level = n => (n <= 0 ? null : n <= 2 ? C.cyan : n <= 5 ? C.lav : n <= 9 ? C.mag : C.yel);
-const AYLAR = ['OCA', 'ŞUB', 'MAR', 'NİS', 'MAY', 'HAZ', 'TEM', 'AĞU', 'EYL', 'EKİ', 'KAS', 'ARA'];
+const AYLAR = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
 function render(weeks) {
   const s = stats(weeks);
@@ -99,24 +99,24 @@ function render(weeks) {
     });
     const m = +w[0].date.slice(5, 7) - 1;
     if (m !== lastMonth) {
-      if (lastMonth !== -1 || +w[0].date.slice(8, 10) <= 7) months += `<text x="${x}" y="306" font-size="9" fill="${C.dim}" letter-spacing="1">${AYLAR[m]}</text>`;
+      if (lastMonth !== -1 || +w[0].date.slice(8, 10) <= 7) months += `<text x="${x}" y="306" font-size="12" fill="${C.dim}" letter-spacing="1">${AYLAR[m]}</text>`;
       lastMonth = m;
     }
     if (isNow) roofs += `<text x="${x + W / 2}" y="${y - 10}" font-size="9" fill="${C.yel}" text-anchor="middle">▼</text>`;
   });
   const updated = new Date().toISOString().slice(0, 10);
   const stat = (x, label, val, col) =>
-    `<text x="${x}" y="114" font-size="20" font-weight="700" fill="${col}">${val}</text><text x="${x}" y="130" font-size="9" fill="${C.dim}" letter-spacing="2">${label}</text>`;
+    `<text x="${x}" y="114" font-size="20" font-weight="700" fill="${col}">${val}</text><text x="${x}" y="131" font-size="12" fill="${C.dim}" letter-spacing="1">${label}</text>`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Katkı silüeti: son bir yılda ${s.total} katkı, ${s.active} aktif gün, en uzun seri ${s.longest} gün">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 18 1000 302" width="1000" height="302" role="img" aria-label="Katkı silüeti: son bir yılda ${s.total} katkı, ${s.active} aktif gün, en uzun seri ${s.longest} gün">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03020A"/><stop offset=".7" stop-color="#0B0922"/><stop offset="1" stop-color="#1B0C32"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07061A"/><stop offset="1" stop-color="#0B0922"/></linearGradient>
     <linearGradient id="lucy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".35" stop-color="${C.cyan}"/><stop offset=".7" stop-color="${C.lav}"/><stop offset="1" stop-color="${C.mag}"/></linearGradient>
     <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.cyan}" stop-opacity="0"/><stop offset=".2" stop-color="${C.cyan}"/><stop offset=".8" stop-color="${C.mag}"/><stop offset="1" stop-color="${C.mag}" stop-opacity="0"/></linearGradient>
     <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.mag}" stop-opacity="0"/><stop offset="1" stop-color="${C.mag}" stop-opacity=".22"/></linearGradient>
     <radialGradient id="moon" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#E4E8FF"/><stop offset="1" stop-color="#A9B4E6"/></radialGradient>
     <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#CFF8FF" stop-opacity=".45"/><stop offset="1" stop-color="${C.lav}" stop-opacity="0"/></radialGradient>
-    <clipPath id="card"><rect x="10" y="10" width="980" height="300" rx="16"/></clipPath>
+    <clipPath id="card"><rect width="1000" height="320"/></clipPath>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <style>
@@ -126,40 +126,37 @@ function render(weeks) {
     .train{animation:train 11s linear infinite}@keyframes train{from{transform:translateX(-120px)}to{transform:translateX(1100px)}}
   </style>
   <g clip-path="url(#card)">
-    <rect x="10" y="10" width="980" height="300" fill="url(#sky)"/>
+    <rect width="1000" height="320" fill="url(#sky)"/>
     <g fill="#EAF6FF"><circle class="tw" cx="520" cy="40" r="1.1"/><circle class="tw" cx="640" cy="90" r="1" style="animation-delay:-1s"/><circle class="tw" cx="740" cy="34" r="1.2" style="animation-delay:-2s"/><circle class="tw" cx="960" cy="120" r="1"/><circle class="tw" cx="470" cy="110" r=".9" style="animation-delay:-.6s"/></g>
 
-    <circle cx="880" cy="70" r="80" fill="url(#halo)"/>
-    <circle cx="880" cy="70" r="32" fill="url(#moon)"/>
-    <g fill="#A3ADDF" opacity=".55"><ellipse cx="870" cy="60" rx="6" ry="4.5"/><ellipse cx="892" cy="82" rx="8" ry="5.5"/><ellipse cx="894" cy="58" rx="3" ry="2.4"/></g>
     <g filter="url(#glow)">
       <path d="M816 40 l2 4.6 4.6 2 -4.6 2 -2 4.6 -2 -4.6 -4.6 -2 4.6 -2z" fill="${C.cyan}" class="tw"/>
       <path d="M830 52 l1.5 3.4 3.4 1.5 -3.4 1.5 -1.5 3.4 -1.5 -3.4 -3.4 -1.5 3.4 -1.5z" fill="${C.yel}" class="tw" style="animation-delay:-1.5s"/>
     </g>
 
-    <text x="34" y="40" font-size="11" fill="${C.yel}" letter-spacing="3">TRACE <tspan fill="${C.dim}">//</tspan> <tspan fill="${C.txt}">commit_skyline</tspan>   <tspan fill="${C.dim}" font-size="9" letter-spacing="1">güncellendi ${updated}</tspan></text>
+    <text x="${34 + String(s.total).length * 21 + 10 + 150}" y="80" font-size="12" fill="${C.dim}" letter-spacing="1">· updated ${updated}</text>
     <text x="34" y="80" font-size="34" font-weight="700" fill="url(#lucy)" filter="url(#glow)">${s.total}</text>
-    <text x="${34 + String(s.total).length * 21 + 10}" y="80" font-size="11" fill="${C.dim}">katkı · son 1 yıl</text>
-    ${stat(34, 'AKTİF GÜN', s.active, C.cyan)}
-    ${stat(134, 'EN UZUN SERİ', s.longest + 'g', C.mag)}
-    ${stat(254, 'ŞU ANKİ SERİ', s.current + 'g', C.yel)}
+    <text x="${34 + String(s.total).length * 21 + 10}" y="80" font-size="14" fill="${C.dim}">in the last year</text>
+    ${stat(34, 'ACTIVE DAYS', s.active, C.cyan)}
+    ${stat(144, 'LONGEST STREAK', s.longest + 'd', C.mag)}
+    ${stat(284, 'CURRENT STREAK', s.current + 'd', C.yel)}
 
-    <rect x="10" y="200" width="980" height="80" fill="url(#fog)"/>
+    <rect y="200" width="1000" height="82" fill="url(#fog)"/>
     <g>${city}</g>
     <g filter="url(#glow)">${roofs}</g>
     <g>${wins}</g>
 
     <!-- ray + tren (David sarısı) -->
-    <rect x="10" y="282" width="980" height="2" fill="url(#rail)" filter="url(#glow)"/>
+    <rect y="282" width="1000" height="2" fill="url(#rail)" filter="url(#glow)"/>
     <g class="train" filter="url(#glow)">
       <rect x="0" y="272" width="84" height="9" rx="3" fill="${C.yel}"/>
       <g fill="#07061A"><rect x="8" y="274" width="8" height="3"/><rect x="22" y="274" width="8" height="3"/><rect x="36" y="274" width="8" height="3"/><rect x="50" y="274" width="8" height="3"/><rect x="64" y="274" width="8" height="3"/></g>
       <rect x="80" y="274" width="4" height="5" fill="#fff"/>
     </g>
-    <rect x="10" y="284" width="980" height="26" fill="#05040F"/>
+    <rect y="284" width="1000" height="36" fill="#07061A"/>
     ${months}
-      </g>
-  <rect x="10" y="10" width="980" height="300" rx="16" fill="none" stroke="${C.lav}" stroke-opacity=".35"/>
+    <path d="M1 0 V320 M999 0 V320" stroke="${C.lav}" stroke-opacity=".28" stroke-width="1.6"/>
+  </g>
 </svg>
 `;
 }
