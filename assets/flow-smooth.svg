@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 226" width="1000" height="226" role="img" aria-label="Açık kaynak: Smooth — Rust ile yazılmış Windows 11 çubuğu ve paneli. 10 değişikliğim projeye alındı, 1 değişiklikte ortak yazarım. 0.7.0 sürümünde yayında. Claude Code yardımıyla.">
+  <defs>
+    <linearGradient id="cable" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="226"><stop offset="0" stop-color="#A6FF3B"/><stop offset="1" stop-color="#A6FF3B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="lucy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EAF6FF"/><stop offset=".35" stop-color="#7FF6FF"/><stop offset=".7" stop-color="#B79CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+    .tw{animation:tw 3.6s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2}50%{opacity:.9}}
+    .live{animation:lv 1.6s ease-in-out infinite}@keyframes lv{50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1000" height="226" fill="#07061A"/>
+  <g fill="#EAF6FF"><circle class="tw" cx="447" cy="38" r="1.1" style="animation-delay:-2.1s"/><circle class="tw" cx="562" cy="115" r="1.2" style="animation-delay:-1.4s"/><circle class="tw" cx="751" cy="6" r="0.9" style="animation-delay:-2.2s"/><circle class="tw" cx="203" cy="163" r="0.9" style="animation-delay:-0.9s"/><circle class="tw" cx="660" cy="97" r="0.7" style="animation-delay:-3.1s"/><circle class="tw" cx="823" cy="207" r="1.2" style="animation-delay:-2.7s"/><circle class="tw" cx="959" cy="6" r="1.2" style="animation-delay:-2.4s"/><circle class="tw" cx="724" cy="203" r="0.7" style="animation-delay:-0.5s"/><circle class="tw" cx="80" cy="24" r="0.8" style="animation-delay:-0.0s"/><circle class="tw" cx="605" cy="214" r="0.8" style="animation-delay:-0.5s"/></g>
+  <path d="M1 0 V226 M999 0 V226" stroke="#B79CFF" stroke-opacity=".28" stroke-width="1.6"/>
+  <rect x="43" y="0" width="2" height="226" fill="url(#cable)"/>
+  <g fill="#FCEE0A" fill-opacity=".75"><rect x="23" y="54.25" width="5" height="2.5"/><rect x="60" y="54.25" width="5" height="2.5"/><rect x="23" y="61.25" width="5" height="2.5"/><rect x="60" y="61.25" width="5" height="2.5"/><rect x="23" y="68.25" width="5" height="2.5"/><rect x="60" y="68.25" width="5" height="2.5"/><rect x="23" y="75.25" width="5" height="2.5"/><rect x="60" y="75.25" width="5" height="2.5"/></g><path d="M29 51 H54 L59 56 V81 H29z" fill="#07061A" stroke="#A6FF3B" stroke-width="2" filter="url(#glow)"/><rect x="38" y="60" width="12" height="12" rx="1" fill="#A6FF3B" class="live"/><text x="92" y="30" font-size="15" fill="#A6FF3B" letter-spacing="2">open source</text><text x="92" y="80" font-size="40" fill="#EAF6FF" font-weight="700" filter="url(#glow)">Smooth</text><text x="960" y="76" font-size="17" fill="#A6FF3B" text-anchor="end" font-weight="700">fursonek/smooth ↗</text><text x="92" y="118" font-size="20" fill="#EAF6FF" >10 değişikliğim projeye alındı, 1 tanesinde ortak yazarım.</text><text x="92" y="148" font-size="18" fill="#C3CBEE" >Wi-Fi, Türkçe gün ve saatler, giriş kodları, çubuk simgeleri.</text><text x="92" y="182" font-size="16" fill="#9A94D6" >Rust · Windows 11 · 0.7.0’da yayında  /  Claude Code yardımıyla</text>
+</svg>
